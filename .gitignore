@@ -12,3 +12,10 @@ dist
 .DS_Store
 *.tsbuildinfo
 .env*.local
+
+# Python files
+.venv/
+__pycache__/
+data/raw/
+data/faers_cache/
+*.parquet

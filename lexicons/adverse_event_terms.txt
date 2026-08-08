@@ -1,0 +1,63 @@
+nausea
+headache
+dizziness
+rash
+fatigue
+insomnia
+vomiting
+diarrhea
+drowsiness
+weight gain
+weight loss
+dry mouth
+itching
+fever
+pain
+muscle pain
+joint pain
+cough
+sore throat
+constipation
+stomach pain
+anxiety
+depression
+tremor
+blurred vision
+hair loss
+sweating
+confusion
+weakness
+swelling
+heart palpitations
+shortness of breath
+chest pain
+high blood pressure
+low blood pressure
+abdominal pain
+acne
+allergy
+alopecia
+anorexia
+back pain
+bloating
+blurred vision
+bruising
+chills
+cramps
+dyspnea
+edema
+erythema
+flatulence
+flushing
+heartburn
+hives
+indigestion
+irritability
+lethargy
+migraine
+nervousness
+pruritus
+somnolence
+tachycardia
+urticaria
+xerostomia

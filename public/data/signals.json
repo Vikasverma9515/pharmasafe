@@ -1,0 +1,3061 @@
+[
+  {
+    "drug_name": "Oxycodone",
+    "event_term": "pain",
+    "mention_count": 4,
+    "max_confidence": 0.7425283972389503,
+    "avg_confidence": 0.3973346810746428,
+    "faers_known": true,
+    "faers_report_count": 41187,
+    "drilldowns": [
+      {
+        "review_id": 47619,
+        "rating": 4.0,
+        "context_text": "rescribed Nucynta 100mg IR and 150mg ER. I have been taking Oxycodone 10mg and tramadol for break through pain. I was on Percocet but developed resistance, and then my PM",
+        "distance": 37,
+        "same_sentence": true,
+        "confidence": 0.7425283972389503
+      },
+      {
+        "review_id": 189752,
+        "rating": 10.0,
+        "context_text": "tactics and drug therapies have ever worked for me. Generic oxycodone was actually given to me after several wisdom tooth extractions, and it was the only thing to completely kill all the pain in my back and anywhere else. All it takes for me is a 10mg",
+        "distance": 119,
+        "same_sentence": true,
+        "confidence": 0.32714061606469563
+      },
+      {
+        "review_id": 189238,
+        "rating": 10.0,
+        "context_text": "e. It made me feel \"thick\" & groggy. It also didn't cut the pain. I asked my Dr. To put me on oxycodone & Oxycontin. I found this to be better at reducing pain wit",
+        "distance": 30,
+        "same_sentence": false,
+        "confidence": 0.3071890788729331
+      },
+      {
+        "review_id": 43260,
+        "rating": 8.0,
+        "context_text": "nd have progressed through just about everything (morphine, oxycodone, Dilaudid, Oxycontin, Fentanyl patches, etc.). My pain management doctor had me on 60 mg of Oxycontin 3 X daily an",
+        "distance": 51,
+        "same_sentence": false,
+        "confidence": 0.21248063212199206
+      }
+    ]
+  },
+  {
+    "drug_name": "Lexapro",
+    "event_term": "anxiety",
+    "mention_count": 4,
+    "max_confidence": 0.28524430059224765,
+    "avg_confidence": 0.2707096336578564,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 93222,
+        "rating": 9.0,
+        "context_text": "ade over the last six years trying to get my depression and anxiety under control. Every single time I had severe adverse side effects, except with Lexapro which worked amazing for about six months. I had given up o",
+        "distance": 81,
+        "same_sentence": false,
+        "confidence": 0.28524430059224765
+      },
+      {
+        "review_id": 140961,
+        "rating": 10.0,
+        "context_text": "\"I am only 18 years old and I have been on 5 mg lexapro (Escitalopram) for 2 years now, haven't had any panic attacks or anxiety since I started it. I feel so much better and no more anxie",
+        "distance": 66,
+        "same_sentence": true,
+        "confidence": 0.2699092260307747
+      },
+      {
+        "review_id": 118807,
+        "rating": 10.0,
+        "context_text": "d be good for a few months and then have a month of extreme anxiety. I have tried almost every medication out there from Celxa, Paxil, Lexapro, Abilify and many more. All of them made me feel emotionles",
+        "distance": 68,
+        "same_sentence": false,
+        "confidence": 0.26964173517417905
+      },
+      {
+        "review_id": 63910,
+        "rating": 10.0,
+        "context_text": "from this though. I don't think it worked quite as well as Lexapro for anxiety but it did the job.\"",
+        "distance": 5,
+        "same_sentence": true,
+        "confidence": 0.25804327283422424
+      }
+    ]
+  },
+  {
+    "drug_name": "Naproxen",
+    "event_term": "pain",
+    "mention_count": 3,
+    "max_confidence": 0.7861819341259905,
+    "avg_confidence": 0.5099969716219727,
+    "faers_known": true,
+    "faers_report_count": 11063,
+    "drilldowns": [
+      {
+        "review_id": 161959,
+        "rating": 2.0,
+        "context_text": "blood in my urine. I experience dizziness, nausea and some pain. This time, along with the Cipro, I've been prescribed Naproxen. Have an appointment with a urologist soon and hoping he wi",
+        "distance": 56,
+        "same_sentence": false,
+        "confidence": 0.7861819341259905
+      },
+      {
+        "review_id": 70070,
+        "rating": 9.0,
+        "context_text": "\"Sciatica pain since June. October started Naproxen 500 and obvious changes. No pain from back to calf, can stand for longer periods of time wit",
+        "distance": 29,
+        "same_sentence": false,
+        "confidence": 0.4036216208576513
+      },
+      {
+        "review_id": 87800,
+        "rating": 9.0,
+        "context_text": "e for my Sciatica, 12 days now and no relief. Desperate for pain relief I took 1 naproxen 500mg. Thank God I did. The pill is a little hard to swallo",
+        "distance": 17,
+        "same_sentence": true,
+        "confidence": 0.34018735988227594
+      }
+    ]
+  },
+  {
+    "drug_name": "Tramadol",
+    "event_term": "pain",
+    "mention_count": 3,
+    "max_confidence": 0.7463719939900154,
+    "avg_confidence": 0.4651222102590508,
+    "faers_known": true,
+    "faers_report_count": 16129,
+    "drilldowns": [
+      {
+        "review_id": 47619,
+        "rating": 4.0,
+        "context_text": "00mg IR and 150mg ER. I have been taking Oxycodone 10mg and tramadol for break through pain. I was on Percocet but developed resistance, and then my PM",
+        "distance": 19,
+        "same_sentence": true,
+        "confidence": 0.7463719939900154
+      },
+      {
+        "review_id": 34131,
+        "rating": 9.0,
+        "context_text": "ect for me is blurred vision. I sleep well after taking the Tramadol and am relatively pain-free for about 6 hours. However, no more for me. I just can",
+        "distance": 19,
+        "same_sentence": true,
+        "confidence": 0.342474828240991
+      },
+      {
+        "review_id": 126871,
+        "rating": 10.0,
+        "context_text": "\"After breaking 3 ribs and taking Vicodin and Tramadol to no relief I asked the doctor for Dilaudid 2 mg every 6 hrs. It took the pain from 9 down to 4 in about 20 minutes. Now I can finally get",
+        "distance": 76,
+        "same_sentence": false,
+        "confidence": 0.3065198085461461
+      }
+    ]
+  },
+  {
+    "drug_name": "Percocet",
+    "event_term": "pain",
+    "mention_count": 3,
+    "max_confidence": 0.721829828650103,
+    "avg_confidence": 0.4944644689997979,
+    "faers_known": true,
+    "faers_report_count": 6519,
+    "drilldowns": [
+      {
+        "review_id": 47619,
+        "rating": 4.0,
+        "context_text": "e been taking Oxycodone 10mg and tramadol for break through pain. I was on Percocet but developed resistance, and then my PM doctor added the N",
+        "distance": 11,
+        "same_sentence": false,
+        "confidence": 0.721829828650103
+      },
+      {
+        "review_id": 135745,
+        "rating": 6.0,
+        "context_text": "e has been a problem with the prosthesis moving I have used Percocet 5 325 regularly to ease the pain this is more or less a Band-Aid until I have another surger",
+        "distance": 29,
+        "same_sentence": true,
+        "confidence": 0.4217691714109181
+      },
+      {
+        "review_id": 41055,
+        "rating": 10.0,
+        "context_text": "me for 5 days while waiting for the procedure and was given percocet 10 / 325 1 every 4 hours. Without it I couldn't have tolerated the pain. Also had very limited side effects, nothing like what the",
+        "distance": 68,
+        "same_sentence": false,
+        "confidence": 0.33979440693837265
+      }
+    ]
+  },
+  {
+    "drug_name": "Lexapro",
+    "event_term": "depression",
+    "mention_count": 3,
+    "max_confidence": 0.6969327596111914,
+    "avg_confidence": 0.435172792645407,
+    "faers_known": true,
+    "faers_report_count": 3696,
+    "drilldowns": [
+      {
+        "review_id": 121317,
+        "rating": 1.0,
+        "context_text": "I felt some relief but it didn't last very long. I'd taken Lexapro and Zoloft in the past and felt that, over time, they were no longer helpful in treating my depression which is why my doctor put me on Effexor. It took me a whil",
+        "distance": 93,
+        "same_sentence": true,
+        "confidence": 0.6969327596111914
+      },
+      {
+        "review_id": 142071,
+        "rating": 8.0,
+        "context_text": "nd have been taking 10 mg of Lexapro for 5 months to combat depression following a divorce. Lexapro has helped greatly with my mood, ability to concentrate and",
+        "distance": 22,
+        "same_sentence": true,
+        "confidence": 0.3233413177327819
+      },
+      {
+        "review_id": 93222,
+        "rating": 9.0,
+        "context_text": "ntidepressant made over the last six years trying to get my depression and anxiety under control. Every single time I had severe adverse side effects, except with Lexapro which worked amazing for about six months. I had given up o",
+        "distance": 93,
+        "same_sentence": false,
+        "confidence": 0.28524430059224765
+      }
+    ]
+  },
+  {
+    "drug_name": "Norco",
+    "event_term": "pain",
+    "mention_count": 3,
+    "max_confidence": 0.34704374275770883,
+    "avg_confidence": 0.3131103622946329,
+    "faers_known": true,
+    "faers_report_count": 4071,
+    "drilldowns": [
+      {
+        "review_id": 193268,
+        "rating": 10.0,
+        "context_text": "\"I had right shoulder ,arm, and neck pain for 2 weeks - I had taken norco at night so I could sleep but the pain was to much and I ha",
+        "distance": 27,
+        "same_sentence": true,
+        "confidence": 0.34704374275770883
+      },
+      {
+        "review_id": 57640,
+        "rating": 9.0,
+        "context_text": "painful surgery and was prescribed the 10/325 hydrocodone (norco) for my pain. One tablet every 4-6 hours the first 2 weeks post op helpe",
+        "distance": 9,
+        "same_sentence": true,
+        "confidence": 0.3027464130353199
+      },
+      {
+        "review_id": 57398,
+        "rating": 9.0,
+        "context_text": "10 mg IR one or two more times during the day. I still take Norco for breakthrough pain, but even that doesn't seem to touch the pain anymore... I",
+        "distance": 18,
+        "same_sentence": true,
+        "confidence": 0.2895409310908699
+      }
+    ]
+  },
+  {
+    "drug_name": "Elavil",
+    "event_term": "depression",
+    "mention_count": 3,
+    "max_confidence": 0.31959716419987605,
+    "avg_confidence": 0.27539013560392994,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 169648,
+        "rating": 10.0,
+        "context_text": "\"I have been on Elavil for 7 months now. I take 20mg every night for severe pain in my shoulders, arms and neck and also for depression. It's the best thing I have taken and I have tried loads of",
+        "distance": 103,
+        "same_sentence": false,
+        "confidence": 0.31959716419987605
+      },
+      {
+        "review_id": 181675,
+        "rating": 10.0,
+        "context_text": "d and given electric shock treatments for a month. Then the depression returned in 1982(same year of menopause). My psychiatrist prescribed Elavil, then Palimor, and then Prozac. I am now 81 and take the sa",
+        "distance": 70,
+        "same_sentence": false,
+        "confidence": 0.28418429722989913
+      },
+      {
+        "review_id": 86719,
+        "rating": 9.0,
+        "context_text": "me insomnia. My M.D. prescribed Triavil 4mg Trilafon / 10mg Elavil. This was many years ago and I remember that it had a very quick effect on me. Anxiety gone in one day and depression was almost totally eliminated in 4 weeks. I realize now tha",
+        "distance": 108,
+        "same_sentence": false,
+        "confidence": 0.22238894538201456
+      }
+    ]
+  },
+  {
+    "drug_name": "Sertraline",
+    "event_term": "anxiety",
+    "mention_count": 2,
+    "max_confidence": 0.7024418468702658,
+    "avg_confidence": 0.4977043057508973,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 210954,
+        "rating": 3.0,
+        "context_text": "\"Have been on sertraline and citalapram both unsuccessfully in the past, Mirtazapine was a final resort and whilst for the most part my low mood and anxiety has surpassed the side effects of this drug are way too muc",
+        "distance": 125,
+        "same_sentence": true,
+        "confidence": 0.7024418468702658
+      },
+      {
+        "review_id": 64872,
+        "rating": 8.0,
+        "context_text": "\"I've struggled with anxiety & depression my entire life, & I was wary of starting sertraline(at age 20) but 50mg a day has changed me for the better. I'",
+        "distance": 55,
+        "same_sentence": true,
+        "confidence": 0.2929667646315289
+      }
+    ]
+  },
+  {
+    "drug_name": "Zoloft",
+    "event_term": "depression",
+    "mention_count": 2,
+    "max_confidence": 0.6953267428271234,
+    "avg_confidence": 0.5229028343252595,
+    "faers_known": true,
+    "faers_report_count": 4490,
+    "drilldowns": [
+      {
+        "review_id": 121317,
+        "rating": 1.0,
+        "context_text": "relief but it didn't last very long. I'd taken Lexapro and Zoloft in the past and felt that, over time, they were no longer helpful in treating my depression which is why my doctor put me on Effexor. It took me a whil",
+        "distance": 82,
+        "same_sentence": true,
+        "confidence": 0.6953267428271234
+      },
+      {
+        "review_id": 95681,
+        "rating": 7.0,
+        "context_text": "\"I took Zoloft for a couple of years...it worked great for depression but it absolutely killed my sex drive.\"",
+        "distance": 45,
+        "same_sentence": true,
+        "confidence": 0.35047892582339557
+      }
+    ]
+  },
+  {
+    "drug_name": "Pristiq",
+    "event_term": "depression",
+    "mention_count": 2,
+    "max_confidence": 0.6445545438352561,
+    "avg_confidence": 0.47740721675216824,
+    "faers_known": true,
+    "faers_report_count": 1445,
+    "drilldowns": [
+      {
+        "review_id": 186252,
+        "rating": 1.0,
+        "context_text": "\"Depression has got worse causing me to miss work. Have been on 20 different antidepressants over 7 years. Pristiq didn't help at all for me, headaches, foggy and nausea. Als",
+        "distance": 96,
+        "same_sentence": false,
+        "confidence": 0.6445545438352561
+      },
+      {
+        "review_id": 205463,
+        "rating": 9.0,
+        "context_text": "One of them landed me in the ER. I was then diagnosed with depression. I was put on Pristiq and with time it started working. I took the medication for",
+        "distance": 15,
+        "same_sentence": false,
+        "confidence": 0.31025988966908036
+      }
+    ]
+  },
+  {
+    "drug_name": "Senna",
+    "event_term": "constipation",
+    "mention_count": 2,
+    "max_confidence": 0.4551026192523576,
+    "avg_confidence": 0.35887302609175636,
+    "faers_known": true,
+    "faers_report_count": 2490,
+    "drilldowns": [
+      {
+        "review_id": 185644,
+        "rating": 8.0,
+        "context_text": "nacking. Few times felt dizzy, increased H2O & ate protein. Constipation is main problem now. Senna tea &lots of H2O to help. Little exercise now, but will sta",
+        "distance": 22,
+        "same_sentence": false,
+        "confidence": 0.4551026192523576
+      },
+      {
+        "review_id": 215379,
+        "rating": 10.0,
+        "context_text": "esis: Have tried every single laxative and Rx treatment for constipation so bad I'd feel sick. I take 8 mg of senna at night and it works wonders in 8 hours. Most importantly,",
+        "distance": 38,
+        "same_sentence": false,
+        "confidence": 0.2626434329311551
+      }
+    ]
+  },
+  {
+    "drug_name": "Meloxicam",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.4168187003363744,
+    "avg_confidence": 0.36959852247575264,
+    "faers_known": true,
+    "faers_report_count": 4889,
+    "drilldowns": [
+      {
+        "review_id": 164419,
+        "rating": 6.0,
+        "context_text": "\"Started on Meloxicam 15mg and it did nothing. Was in so much pain in my knees that i called my Dr. and he prescribed Diclofen",
+        "distance": 41,
+        "same_sentence": false,
+        "confidence": 0.4168187003363744
+      },
+      {
+        "review_id": 171881,
+        "rating": 9.0,
+        "context_text": "\"knee and back pain: I have been using meloxicam for about 2 weeks and I can see very much improvement of th",
+        "distance": 20,
+        "same_sentence": true,
+        "confidence": 0.3223783446151309
+      }
+    ]
+  },
+  {
+    "drug_name": "Skyla",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.40824562613745347,
+    "avg_confidence": 0.34788084667772223,
+    "faers_known": true,
+    "faers_report_count": 147,
+    "drilldowns": [
+      {
+        "review_id": 165827,
+        "rating": 9.0,
+        "context_text": "birth control pills. I reluctantly made the decision to get skyla. The measuring and insertion is the most excruciating pain I've ever felt however it was maybe 30 seconds for each. Af",
+        "distance": 55,
+        "same_sentence": false,
+        "confidence": 0.40824562613745347
+      },
+      {
+        "review_id": 166660,
+        "rating": 10.0,
+        "context_text": "iod cramping is on. the only thing bothering me is the back pain so far. Some days I have spotting, others nothing at all. I honestly forget I have Skyla in\"",
+        "distance": 84,
+        "same_sentence": false,
+        "confidence": 0.28751606721799094
+      }
+    ]
+  },
+  {
+    "drug_name": "Chantix",
+    "event_term": "nausea",
+    "mention_count": 2,
+    "max_confidence": 0.3833053380235833,
+    "avg_confidence": 0.37255905031039643,
+    "faers_known": true,
+    "faers_report_count": 13691,
+    "drilldowns": [
+      {
+        "review_id": 200554,
+        "rating": 9.0,
+        "context_text": "\"I am on day 9 taking Chantix and find it working like a miracle pill. I had some of the side effects, mostly nausea but found if I would eat something substantial and drink lo",
+        "distance": 81,
+        "same_sentence": false,
+        "confidence": 0.3833053380235833
+      },
+      {
+        "review_id": 200382,
+        "rating": 9.0,
+        "context_text": "day since about 12. I am now 24. I am on \"Week 3, Day 1\" of Chantix. The first day was HORRIBLE! I had my kids lay with me on the couch because I just had to lay down! Since then I have had occasional nausea but felt fine. This medicine is a miracle for me! I have tr",
+        "distance": 134,
+        "same_sentence": false,
+        "confidence": 0.36181276259720957
+      }
+    ]
+  },
+  {
+    "drug_name": "Escitalopram",
+    "event_term": "anxiety",
+    "mention_count": 2,
+    "max_confidence": 0.35744371953079357,
+    "avg_confidence": 0.31367647278078414,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 141486,
+        "rating": 8.0,
+        "context_text": "medication since I came to terms with my depress.and anxi. Escitalopram has made a huge change in the pass few weeks of taking it. Even my professor said I look so much happier. I'm not pulling at my hair(anxiety) and only reason why I wont get out of bed is now b.c I'm s",
+        "distance": 134,
+        "same_sentence": false,
+        "confidence": 0.35744371953079357
+      },
+      {
+        "review_id": 140961,
+        "rating": 10.0,
+        "context_text": "\"I am only 18 years old and I have been on 5 mg lexapro (Escitalopram) for 2 years now, haven't had any panic attacks or anxiety since I started it. I feel so much better and no more anxie",
+        "distance": 52,
+        "same_sentence": true,
+        "confidence": 0.2699092260307747
+      }
+    ]
+  },
+  {
+    "drug_name": "Enbrel",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.3565988804217278,
+    "avg_confidence": 0.3190453694703401,
+    "faers_known": true,
+    "faers_report_count": 42559,
+    "drilldowns": [
+      {
+        "review_id": 137728,
+        "rating": 9.0,
+        "context_text": "he found out I had ankylosing spondylitis. He started me on enbrel and I stayed off my feet for a week resting my body. I got better and better ever week no pain at all. I just now am noticing my feet hurting, one knee an",
+        "distance": 91,
+        "same_sentence": false,
+        "confidence": 0.3565988804217278
+      },
+      {
+        "review_id": 12838,
+        "rating": 8.0,
+        "context_text": "\"I have been on Enbrel for 6 months - - after spending 23 years on various other rheumatoid arthritis medicines and 10 years of steroids. I have been totally free of pain and stiffness. The only drawback is the injection from the",
+        "distance": 144,
+        "same_sentence": false,
+        "confidence": 0.2814918585189525
+      }
+    ]
+  },
+  {
+    "drug_name": "Prednisone",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.34831350700308555,
+    "avg_confidence": 0.31767058007253096,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 87800,
+        "rating": 9.0,
+        "context_text": "\"I am currently taking Celebrex and Prednisone for my Sciatica, 12 days now and no relief. Desperate for pain relief I took 1 naproxen 500mg. Thank God I did. The pill i",
+        "distance": 59,
+        "same_sentence": false,
+        "confidence": 0.34831350700308555
+      },
+      {
+        "review_id": 134117,
+        "rating": 10.0,
+        "context_text": "eeks after the dental surgery!! Ibuprofen did not touch the pain. Then the doctor gave me a Prednisone pack. Two thirds through the first day the pain was mostly",
+        "distance": 28,
+        "same_sentence": false,
+        "confidence": 0.28702765314197637
+      }
+    ]
+  },
+  {
+    "drug_name": "Paxil",
+    "event_term": "anxiety",
+    "mention_count": 2,
+    "max_confidence": 0.33626314724673323,
+    "avg_confidence": 0.30295244121045617,
+    "faers_known": true,
+    "faers_report_count": 3717,
+    "drilldowns": [
+      {
+        "review_id": 196941,
+        "rating": 9.0,
+        "context_text": "a my house. After about 4 days of the medication, I felt my anxiety had worsened and almost quit Paxil about a week in. I'm writing this today feeling almost back",
+        "distance": 30,
+        "same_sentence": true,
+        "confidence": 0.33626314724673323
+      },
+      {
+        "review_id": 118807,
+        "rating": 10.0,
+        "context_text": "d be good for a few months and then have a month of extreme anxiety. I have tried almost every medication out there from Celxa, Paxil, Lexapro, Abilify and many more. All of them made me feel e",
+        "distance": 61,
+        "same_sentence": false,
+        "confidence": 0.26964173517417905
+      }
+    ]
+  },
+  {
+    "drug_name": "Linzess",
+    "event_term": "constipation",
+    "mention_count": 2,
+    "max_confidence": 0.3245422538326464,
+    "avg_confidence": 0.3089089151687834,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 210314,
+        "rating": 10.0,
+        "context_text": "\"I have suffered from constipation all my life. I'm 60 and take medications for my heart and it has gotten worse. I've been taking Linzess for two months now and it's a miracle drug at least for me.",
+        "distance": 97,
+        "same_sentence": false,
+        "confidence": 0.3245422538326464
+      },
+      {
+        "review_id": 210056,
+        "rating": 10.0,
+        "context_text": "\"I spoke with my doctor about constipation I am having on this diet. He walked me in the supply closet and handed me a sample of Linzess. I go to my desk and sit and start working away, about 30 m",
+        "distance": 87,
+        "same_sentence": false,
+        "confidence": 0.29327557650492037
+      }
+    ]
+  },
+  {
+    "drug_name": "Morphine",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.31903459974923104,
+    "avg_confidence": 0.2648842972401305,
+    "faers_known": true,
+    "faers_report_count": 17549,
+    "drilldowns": [
+      {
+        "review_id": 189238,
+        "rating": 10.0,
+        "context_text": "\"After an injury with a chainsaw. I was put on morphine. It made me feel \"thick\" & groggy. It also didn't cut the pain. I asked my Dr. To put me on oxycodone & Oxycontin. I found",
+        "distance": 59,
+        "same_sentence": false,
+        "confidence": 0.31903459974923104
+      },
+      {
+        "review_id": 43260,
+        "rating": 8.0,
+        "context_text": "codeine and have progressed through just about everything (morphine, oxycodone, Dilaudid, Oxycontin, Fentanyl patches, etc.). My pain management doctor had me on 60 mg of Oxycontin 3 X daily an",
+        "distance": 62,
+        "same_sentence": false,
+        "confidence": 0.21073399473103002
+      }
+    ]
+  },
+  {
+    "drug_name": "Dilaudid",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.3044561006558424,
+    "avg_confidence": 0.259048511450142,
+    "faers_known": true,
+    "faers_report_count": 20597,
+    "drilldowns": [
+      {
+        "review_id": 126871,
+        "rating": 10.0,
+        "context_text": "ng Vicodin and Tramadol to no relief I asked the doctor for Dilaudid 2 mg every 6 hrs. It took the pain from 9 down to 4 in about 20 minutes. Now I can finally get",
+        "distance": 31,
+        "same_sentence": false,
+        "confidence": 0.3044561006558424
+      },
+      {
+        "review_id": 43260,
+        "rating": 8.0,
+        "context_text": "gressed through just about everything (morphine, oxycodone, Dilaudid, Oxycontin, Fentanyl patches, etc.). My pain management doctor had me on 60 mg of Oxycontin 3 X daily an",
+        "distance": 41,
+        "same_sentence": false,
+        "confidence": 0.21364092224444167
+      }
+    ]
+  },
+  {
+    "drug_name": "OxyContin",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.301593781937007,
+    "avg_confidence": 0.25761735209072434,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 189238,
+        "rating": 10.0,
+        "context_text": "idn't cut the pain. I asked my Dr. To put me on oxycodone & Oxycontin. I found this to be better at reducing pain without the brain fog.\"",
+        "distance": 40,
+        "same_sentence": false,
+        "confidence": 0.301593781937007
+      },
+      {
+        "review_id": 43260,
+        "rating": 8.0,
+        "context_text": "rough just about everything (morphine, oxycodone, Dilaudid, Oxycontin, Fentanyl patches, etc.). My pain management doctor had me on 60 mg of Oxycontin 3 X daily an",
+        "distance": 30,
+        "same_sentence": false,
+        "confidence": 0.21364092224444167
+      }
+    ]
+  },
+  {
+    "drug_name": "Codeine",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.29796699478232347,
+    "avg_confidence": 0.2961506252635564,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 4189,
+        "rating": 10.0,
+        "context_text": "\"Very effective. I have osteoarthritis and can be pain free with Codeine. It is more effective with Ibuprofen. ALSO profoundly lifts",
+        "distance": 11,
+        "same_sentence": true,
+        "confidence": 0.29796699478232347
+      },
+      {
+        "review_id": 43260,
+        "rating": 8.0,
+        "context_text": "\"I have been taking narcotics for chronic pain for about 25 years now. I started with Tylenol with codeine and have progressed through just about everything (morphine",
+        "distance": 53,
+        "same_sentence": false,
+        "confidence": 0.29433425574478933
+      }
+    ]
+  },
+  {
+    "drug_name": "Fentanyl",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.29514575868671694,
+    "avg_confidence": 0.2609190294811216,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 36749,
+        "rating": 9.0,
+        "context_text": "was on. I tried everything for pain, then someone suggested pain management finally a doctor listened. He put me on the Fentanyl patch. I feel like I'm 20 again. I can work, do things I co",
+        "distance": 56,
+        "same_sentence": false,
+        "confidence": 0.29514575868671694
+      },
+      {
+        "review_id": 43260,
+        "rating": 8.0,
+        "context_text": "about everything (morphine, oxycodone, Dilaudid, Oxycontin, Fentanyl patches, etc.). My pain management doctor had me on 60 mg of Oxycontin 3 X daily an",
+        "distance": 20,
+        "same_sentence": false,
+        "confidence": 0.22669230027552625
+      }
+    ]
+  },
+  {
+    "drug_name": "Lortab",
+    "event_term": "pain",
+    "mention_count": 2,
+    "max_confidence": 0.27141948175012764,
+    "avg_confidence": 0.2712728502364747,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 91001,
+        "rating": 10.0,
+        "context_text": "ive disc disease and this pill has worked amazingly for the pain. Just 5mg helped great and I had my life back till my doctor took me off of it. I had no side effects and it worked wonders, also Lortab and Lorcet has worked great. \"",
+        "distance": 131,
+        "same_sentence": false,
+        "confidence": 0.27141948175012764
+      },
+      {
+        "review_id": 78087,
+        "rating": 10.0,
+        "context_text": "\"I have kidney and liver problems. So far this is the best pain medicine that I have found with the least amount of Tylenol or Ibuprofen. Xodol has half the Tylenol than Lortab so it is easier on my liver. As far as how well it works, f",
+        "distance": 107,
+        "same_sentence": false,
+        "confidence": 0.2711262187228217
+      }
+    ]
+  },
+  {
+    "drug_name": "Wellbutrin XL",
+    "event_term": "depression",
+    "mention_count": 2,
+    "max_confidence": 0.2552076578141805,
+    "avg_confidence": 0.21976155184832682,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 225611,
+        "rating": 10.0,
+        "context_text": "\"Tried Bupropion SR generic first, worked well for depression and rid me of my feelings of despair and hopelessness but it made me very irritable and I was up and down all day. I switched to genuine Wellbutrin XL and what a difference, can only assume the coating on these",
+        "distance": 138,
+        "same_sentence": false,
+        "confidence": 0.2552076578141805
+      },
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "ressed and hadn't slept in 4 days. Was diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for",
+        "distance": 26,
+        "same_sentence": false,
+        "confidence": 0.18431544588247317
+      }
+    ]
+  },
+  {
+    "drug_name": "Wellbutrin",
+    "event_term": "depression",
+    "mention_count": 2,
+    "max_confidence": 0.25237589208722044,
+    "avg_confidence": 0.2183456689848468,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 225611,
+        "rating": 10.0,
+        "context_text": "\"Tried Bupropion SR generic first, worked well for depression and rid me of my feelings of despair and hopelessness but it made me very irritable and I was up and down all day. I switched to genuine Wellbutrin XL and what a difference, can only assume the coating on th",
+        "distance": 138,
+        "same_sentence": false,
+        "confidence": 0.25237589208722044
+      },
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "ressed and hadn't slept in 4 days. Was diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle f",
+        "distance": 26,
+        "same_sentence": false,
+        "confidence": 0.18431544588247317
+      }
+    ]
+  },
+  {
+    "drug_name": "Ciprofloxacin",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.802751129475999,
+    "avg_confidence": 0.802751129475999,
+    "faers_known": true,
+    "faers_report_count": 5295,
+    "drilldowns": [
+      {
+        "review_id": 161959,
+        "rating": 2.0,
+        "context_text": "3rd infection in 3 months but the hospital keep prescribing Ciprofloxacin 500 mgs, fine for a short while, but the infection starts again, with lots of blood in my urine. I experience dizziness, nausea and some pain. This time, along with the Cipro, I've been prescribed Napr",
+        "distance": 138,
+        "same_sentence": false,
+        "confidence": 0.802751129475999
+      }
+    ]
+  },
+  {
+    "drug_name": "Naproxen",
+    "event_term": "dizziness",
+    "mention_count": 1,
+    "max_confidence": 0.802467375333173,
+    "avg_confidence": 0.802467375333173,
+    "faers_known": true,
+    "faers_report_count": 6538,
+    "drilldowns": [
+      {
+        "review_id": 161959,
+        "rating": 2.0,
+        "context_text": "starts again, with lots of blood in my urine. I experience dizziness, nausea and some pain. This time, along with the Cipro, I've been prescribed Naproxen. Have an appointment with a urologist soon and hoping he wi",
+        "distance": 78,
+        "same_sentence": false,
+        "confidence": 0.802467375333173
+      }
+    ]
+  },
+  {
+    "drug_name": "Ciprofloxacin",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.8016062972986123,
+    "avg_confidence": 0.8016062972986123,
+    "faers_known": true,
+    "faers_report_count": 5212,
+    "drilldowns": [
+      {
+        "review_id": 161959,
+        "rating": 2.0,
+        "context_text": "3rd infection in 3 months but the hospital keep prescribing Ciprofloxacin 500 mgs, fine for a short while, but the infection starts again, with lots of blood in my urine. I experience dizziness, nausea and some pain. This time, along with the Cipro, I've been p",
+        "distance": 122,
+        "same_sentence": false,
+        "confidence": 0.8016062972986123
+      }
+    ]
+  },
+  {
+    "drug_name": "Naproxen",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.7954162669153872,
+    "avg_confidence": 0.7954162669153872,
+    "faers_known": true,
+    "faers_report_count": 9288,
+    "drilldowns": [
+      {
+        "review_id": 161959,
+        "rating": 2.0,
+        "context_text": "in, with lots of blood in my urine. I experience dizziness, nausea and some pain. This time, along with the Cipro, I've been prescribed Naproxen. Have an appointment with a urologist soon and hoping he wi",
+        "distance": 70,
+        "same_sentence": false,
+        "confidence": 0.7954162669153872
+      }
+    ]
+  },
+  {
+    "drug_name": "Ciprofloxacin",
+    "event_term": "dizziness",
+    "mention_count": 1,
+    "max_confidence": 0.7922079300178587,
+    "avg_confidence": 0.7922079300178587,
+    "faers_known": true,
+    "faers_report_count": 3260,
+    "drilldowns": [
+      {
+        "review_id": 161959,
+        "rating": 2.0,
+        "context_text": "3rd infection in 3 months but the hospital keep prescribing Ciprofloxacin 500 mgs, fine for a short while, but the infection starts again, with lots of blood in my urine. I experience dizziness, nausea and some pain. This time, along with the Cipro, I'v",
+        "distance": 111,
+        "same_sentence": false,
+        "confidence": 0.7922079300178587
+      }
+    ]
+  },
+  {
+    "drug_name": "Boniva",
+    "event_term": "chest pain",
+    "mention_count": 1,
+    "max_confidence": 0.7740623403166641,
+    "avg_confidence": 0.7740623403166641,
+    "faers_known": true,
+    "faers_report_count": 794,
+    "drilldowns": [
+      {
+        "review_id": 137895,
+        "rating": 1.0,
+        "context_text": "\"I had been on Boniva for 18 months and woke one night with severe chest pain and pain in my throat and jaw. For the next three months I",
+        "distance": 46,
+        "same_sentence": true,
+        "confidence": 0.7740623403166641
+      }
+    ]
+  },
+  {
+    "drug_name": "Boniva",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.7740623403166641,
+    "avg_confidence": 0.7740623403166641,
+    "faers_known": true,
+    "faers_report_count": 1490,
+    "drilldowns": [
+      {
+        "review_id": 137895,
+        "rating": 1.0,
+        "context_text": "\"I had been on Boniva for 18 months and woke one night with severe chest pain and pain in my throat and jaw. For the next three months I",
+        "distance": 52,
+        "same_sentence": true,
+        "confidence": 0.7740623403166641
+      }
+    ]
+  },
+  {
+    "drug_name": "Boniva",
+    "event_term": "chills",
+    "mention_count": 1,
+    "max_confidence": 0.7657816088133003,
+    "avg_confidence": 0.7657816088133003,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 137895,
+        "rating": 1.0,
+        "context_text": "\"I had been on Boniva for 18 months and woke one night with severe chest pain and pain in my throat and jaw. For the next three months I ran high fevers and suffered chills and incredible pain. My internist denied that it could be t",
+        "distance": 145,
+        "same_sentence": false,
+        "confidence": 0.7657816088133003
+      }
+    ]
+  },
+  {
+    "drug_name": "Mirena",
+    "event_term": "cramps",
+    "mention_count": 1,
+    "max_confidence": 0.7250220376282261,
+    "avg_confidence": 0.7250220376282261,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 130993,
+        "rating": 4.0,
+        "context_text": "\"I had the Mirena placed in Tuesday. Since I've had it in I have had almost unbearable cramps, headache, and became very dizzy. I'm getting it removed Mo",
+        "distance": 70,
+        "same_sentence": false,
+        "confidence": 0.7250220376282261
+      }
+    ]
+  },
+  {
+    "drug_name": "Mirena",
+    "event_term": "headache",
+    "mention_count": 1,
+    "max_confidence": 0.7250220376282261,
+    "avg_confidence": 0.7250220376282261,
+    "faers_known": true,
+    "faers_report_count": 3893,
+    "drilldowns": [
+      {
+        "review_id": 130993,
+        "rating": 4.0,
+        "context_text": "\"I had the Mirena placed in Tuesday. Since I've had it in I have had almost unbearable cramps, headache, and became very dizzy. I'm getting it removed Monday. I'd",
+        "distance": 78,
+        "same_sentence": false,
+        "confidence": 0.7250220376282261
+      }
+    ]
+  },
+  {
+    "drug_name": "Systane",
+    "event_term": "itching",
+    "mention_count": 1,
+    "max_confidence": 0.7174443699191945,
+    "avg_confidence": 0.7174443699191945,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 79855,
+        "rating": 1.0,
+        "context_text": "\"Have been using SYSTANE on & off for a few weeks and have experienced severe redness, swelling & itching around my eyes. Couldn't figure out at first what was causi",
+        "distance": 74,
+        "same_sentence": true,
+        "confidence": 0.7174443699191945
+      }
+    ]
+  },
+  {
+    "drug_name": "Systane",
+    "event_term": "swelling",
+    "mention_count": 1,
+    "max_confidence": 0.7174443699191945,
+    "avg_confidence": 0.7174443699191945,
+    "faers_known": true,
+    "faers_report_count": 39,
+    "drilldowns": [
+      {
+        "review_id": 79855,
+        "rating": 1.0,
+        "context_text": "\"Have been using SYSTANE on & off for a few weeks and have experienced severe redness, swelling & itching around my eyes. Couldn't figure out at first what",
+        "distance": 63,
+        "same_sentence": true,
+        "confidence": 0.7174443699191945
+      }
+    ]
+  },
+  {
+    "drug_name": "Aviane",
+    "event_term": "weight gain",
+    "mention_count": 1,
+    "max_confidence": 0.7174214628567114,
+    "avg_confidence": 0.7174214628567114,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 5192,
+        "rating": 1.0,
+        "context_text": "the same company. I never experienced any side effects from Aviane, even when first taking them. Since I've been switched to Orysthia, I've experienced all the unpleasant side effects: nausea, massive weight gain, (95 lb to 101 lb) breakouts and major mood swings. \"",
+        "distance": 135,
+        "same_sentence": false,
+        "confidence": 0.7174214628567114
+      }
+    ]
+  },
+  {
+    "drug_name": "Prednisone",
+    "event_term": "hives",
+    "mention_count": 1,
+    "max_confidence": 0.7116883228886459,
+    "avg_confidence": 0.7116883228886459,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 223756,
+        "rating": 2.0,
+        "context_text": "Urticaria for 18 months now 24/7 and my antihistamines and prednisone are no longer helping. My Dr. suggested that I try Xolair. I have had my 2nd injections today and have had no decrease in my hives. I have read that it may take 2 or 3 months before it kicks",
+        "distance": 126,
+        "same_sentence": false,
+        "confidence": 0.7116883228886459
+      }
+    ]
+  },
+  {
+    "drug_name": "Trulicity",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.7053558746691874,
+    "avg_confidence": 0.7053558746691874,
+    "faers_known": true,
+    "faers_report_count": 10226,
+    "drilldowns": [
+      {
+        "review_id": 11639,
+        "rating": 1.0,
+        "context_text": "\"I switched to Trulicity from Tradjenta at the recommendation of my Nurse Practitioner. The first two weeks taking .75 dosage, I had mild nausea and a little bit of a headache that lasted maybe one day. W",
+        "distance": 114,
+        "same_sentence": false,
+        "confidence": 0.7053558746691874
+      }
+    ]
+  },
+  {
+    "drug_name": "Aviane",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.702677711172902,
+    "avg_confidence": 0.702677711172902,
+    "faers_known": true,
+    "faers_report_count": 51,
+    "drilldowns": [
+      {
+        "review_id": 5192,
+        "rating": 1.0,
+        "context_text": "the same company. I never experienced any side effects from Aviane, even when first taking them. Since I've been switched to Orysthia, I've experienced all the unpleasant side effects: nausea, massive weight gain, (95 lb to 101 lb) breakouts and major",
+        "distance": 119,
+        "same_sentence": false,
+        "confidence": 0.702677711172902
+      }
+    ]
+  },
+  {
+    "drug_name": "Mirtazapine",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.7024418468702658,
+    "avg_confidence": 0.7024418468702658,
+    "faers_known": true,
+    "faers_report_count": 2828,
+    "drilldowns": [
+      {
+        "review_id": 210954,
+        "rating": 3.0,
+        "context_text": "sertraline and citalapram both unsuccessfully in the past, Mirtazapine was a final resort and whilst for the most part my low mood and anxiety has surpassed the side effects of this drug are way too muc",
+        "distance": 65,
+        "same_sentence": true,
+        "confidence": 0.7024418468702658
+      }
+    ]
+  },
+  {
+    "drug_name": "Trulicity",
+    "event_term": "headache",
+    "mention_count": 1,
+    "max_confidence": 0.696897721182283,
+    "avg_confidence": 0.696897721182283,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 11639,
+        "rating": 1.0,
+        "context_text": "\"I switched to Trulicity from Tradjenta at the recommendation of my Nurse Practitioner. The first two weeks taking .75 dosage, I had mild nausea and a little bit of a headache that lasted maybe one day. Week three, it all went to hell.",
+        "distance": 143,
+        "same_sentence": false,
+        "confidence": 0.696897721182283
+      }
+    ]
+  },
+  {
+    "drug_name": "Prednisone",
+    "event_term": "urticaria",
+    "mention_count": 1,
+    "max_confidence": 0.6960594871897574,
+    "avg_confidence": 0.6960594871897574,
+    "faers_known": true,
+    "faers_report_count": 10440,
+    "drilldowns": [
+      {
+        "review_id": 223756,
+        "rating": 2.0,
+        "context_text": "\"I am 72 years old and have suffered with Chronic Urticaria for 18 months now 24/7 and my antihistamines and prednisone are no longer helping. My Dr. suggested that I try Xolair.",
+        "distance": 50,
+        "same_sentence": true,
+        "confidence": 0.6960594871897574
+      }
+    ]
+  },
+  {
+    "drug_name": "Abilify",
+    "event_term": "blurred vision",
+    "mention_count": 1,
+    "max_confidence": 0.6924635556282616,
+    "avg_confidence": 0.6924635556282616,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 94854,
+        "rating": 4.0,
+        "context_text": "was awake I didn't feel 'completely there', and I also had blurred vision. I was taken off the Abilify and put onto Quetiapine and was more alert and my vision im",
+        "distance": 22,
+        "same_sentence": false,
+        "confidence": 0.6924635556282616
+      }
+    ]
+  },
+  {
+    "drug_name": "Quetiapine",
+    "event_term": "blurred vision",
+    "mention_count": 1,
+    "max_confidence": 0.6924635556282616,
+    "avg_confidence": 0.6924635556282616,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 94854,
+        "rating": 4.0,
+        "context_text": "was awake I didn't feel 'completely there', and I also had blurred vision. I was taken off the Abilify and put onto Quetiapine and was more alert and my vision improved, so in my case Ab",
+        "distance": 43,
+        "same_sentence": false,
+        "confidence": 0.6924635556282616
+      }
+    ]
+  },
+  {
+    "drug_name": "Cymbalta",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.6921452231556682,
+    "avg_confidence": 0.6921452231556682,
+    "faers_known": true,
+    "faers_report_count": 7883,
+    "drilldowns": [
+      {
+        "review_id": 177925,
+        "rating": 2.0,
+        "context_text": "\"Cymbalta has helped me so much with horrible fibromyalgia pain. It has also helped a great deal with anxiety. However, I no longer believe I can handle the side effects",
+        "distance": 93,
+        "same_sentence": false,
+        "confidence": 0.6921452231556682
+      }
+    ]
+  },
+  {
+    "drug_name": "Cymbalta",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.6788116997307455,
+    "avg_confidence": 0.6788116997307455,
+    "faers_known": true,
+    "faers_report_count": 8898,
+    "drilldowns": [
+      {
+        "review_id": 177925,
+        "rating": 2.0,
+        "context_text": "\"Cymbalta has helped me so much with horrible fibromyalgia pain. It has also helped a great deal with anxiety. However, I n",
+        "distance": 50,
+        "same_sentence": true,
+        "confidence": 0.6788116997307455
+      }
+    ]
+  },
+  {
+    "drug_name": "Pristiq",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.6738887126771973,
+    "avg_confidence": 0.6738887126771973,
+    "faers_known": true,
+    "faers_report_count": 2448,
+    "drilldowns": [
+      {
+        "review_id": 186252,
+        "rating": 1.0,
+        "context_text": "rk. Have been on 20 different antidepressants over 7 years. Pristiq didn't help at all for me, headaches, foggy and nausea. Also shaky at times.\"",
+        "distance": 49,
+        "same_sentence": false,
+        "confidence": 0.6738887126771973
+      }
+    ]
+  },
+  {
+    "drug_name": "Rosuvastatin",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.6454408742880458,
+    "avg_confidence": 0.6454408742880458,
+    "faers_known": true,
+    "faers_report_count": 6280,
+    "drilldowns": [
+      {
+        "review_id": 216746,
+        "rating": 3.0,
+        "context_text": "\"Was put on Rosuvastatin after angioplasty. Weird chest and lungs pain. As if someone stabbing in chest. Pain worsened after lying",
+        "distance": 42,
+        "same_sentence": false,
+        "confidence": 0.6454408742880458
+      }
+    ]
+  },
+  {
+    "drug_name": "Ocella",
+    "event_term": "cramps",
+    "mention_count": 1,
+    "max_confidence": 0.6335408633866302,
+    "avg_confidence": 0.6335408633866302,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 187089,
+        "rating": 3.0,
+        "context_text": "ect my period I get nauseous, dizzy/faint, and get HORRIBLE cramps. I'm really looking forward to going back to ocella. This is not similar to ocella and Yasmin as I was told pre",
+        "distance": 46,
+        "same_sentence": false,
+        "confidence": 0.6335408633866302
+      }
+    ]
+  },
+  {
+    "drug_name": "Cymbalta",
+    "event_term": "constipation",
+    "mention_count": 1,
+    "max_confidence": 0.623805773173856,
+    "avg_confidence": 0.623805773173856,
+    "faers_known": true,
+    "faers_report_count": 2707,
+    "drilldowns": [
+      {
+        "review_id": 177925,
+        "rating": 2.0,
+        "context_text": "hs, despite exercise and calorie restriction. I have severe constipation, very odd dreams, and hot flashes. It is such a shame, because my fibromyalgia is so much better with Cymbalta.\"",
+        "distance": 103,
+        "same_sentence": false,
+        "confidence": 0.623805773173856
+      }
+    ]
+  },
+  {
+    "drug_name": "Mirena",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.5890116153718249,
+    "avg_confidence": 0.5890116153718249,
+    "faers_known": true,
+    "faers_report_count": 6808,
+    "drilldowns": [
+      {
+        "review_id": 149383,
+        "rating": 4.0,
+        "context_text": "\"I had Mirena inserted in February while I was on my cycle. The insertion wasn't killer, the pain came after when I was leaving the doc. Felt like pulling ov",
+        "distance": 80,
+        "same_sentence": false,
+        "confidence": 0.5890116153718249
+      }
+    ]
+  },
+  {
+    "drug_name": "Montelukast",
+    "event_term": "swelling",
+    "mention_count": 1,
+    "max_confidence": 0.5841927783070597,
+    "avg_confidence": 0.5841927783070597,
+    "faers_known": true,
+    "faers_report_count": 725,
+    "drilldowns": [
+      {
+        "review_id": 120350,
+        "rating": 2.0,
+        "context_text": "ger needed my rescue inhaler. After about 2 weeks of taking montelukast my feet and ankles started swelling and my hands and feet started going numb. I eventually had",
+        "distance": 28,
+        "same_sentence": true,
+        "confidence": 0.5841927783070597
+      }
+    ]
+  },
+  {
+    "drug_name": "Amitriptyline",
+    "event_term": "dizziness",
+    "mention_count": 1,
+    "max_confidence": 0.5704222797514181,
+    "avg_confidence": 0.5704222797514181,
+    "faers_known": true,
+    "faers_report_count": 4878,
+    "drilldowns": [
+      {
+        "review_id": 219849,
+        "rating": 1.0,
+        "context_text": "\"My Dr prescribed 10mg Amitriptyline/day for chronic migraines (daily with no apparent cause) and I managed to last 5 days on the meds. I had horrible dizziness, was lightheaded whenever I stood up, had the weirdest drea",
+        "distance": 115,
+        "same_sentence": false,
+        "confidence": 0.5704222797514181
+      }
+    ]
+  },
+  {
+    "drug_name": "Kariva",
+    "event_term": "acne",
+    "mention_count": 1,
+    "max_confidence": 0.562745166548564,
+    "avg_confidence": 0.562745166548564,
+    "faers_known": true,
+    "faers_report_count": 4,
+    "drilldowns": [
+      {
+        "review_id": 100474,
+        "rating": 1.0,
+        "context_text": "went up to a large DD). No sex drive, extreme mood swings, acne and increased appetite. I can't wait to get off this pill. Look for other options before taking Kariva.\"",
+        "distance": 97,
+        "same_sentence": false,
+        "confidence": 0.562745166548564
+      }
+    ]
+  },
+  {
+    "drug_name": "Baclofen",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.5517353389280665,
+    "avg_confidence": 0.5517353389280665,
+    "faers_known": true,
+    "faers_report_count": 6315,
+    "drilldowns": [
+      {
+        "review_id": 22087,
+        "rating": 1.0,
+        "context_text": "I have ankylosing spondylitis. Very painful. Started taking baclofen five days ago. NO relief! Too early for good results? Excruciating pain! Where to get relief?\"",
+        "distance": 68,
+        "same_sentence": false,
+        "confidence": 0.5517353389280665
+      }
+    ]
+  },
+  {
+    "drug_name": "Augmentin",
+    "event_term": "headache",
+    "mention_count": 1,
+    "max_confidence": 0.5015127398845236,
+    "avg_confidence": 0.5015127398845236,
+    "faers_known": true,
+    "faers_report_count": 963,
+    "drilldowns": [
+      {
+        "review_id": 175473,
+        "rating": 5.0,
+        "context_text": "what's worse....the cellulitis infection or side effects of augmentin. Headache, gassiness, bloating, stomach upset from day one. Horrible",
+        "distance": 2,
+        "same_sentence": true,
+        "confidence": 0.5015127398845236
+      }
+    ]
+  },
+  {
+    "drug_name": "Mirena",
+    "event_term": "itching",
+    "mention_count": 1,
+    "max_confidence": 0.48911057497134175,
+    "avg_confidence": 0.48911057497134175,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 130768,
+        "rating": 6.0,
+        "context_text": "\"I had Mirena fitted 4 weeks ago and immediately I started with rashes and itching, first on my neck, then face, then arms. I've been prescrib",
+        "distance": 62,
+        "same_sentence": true,
+        "confidence": 0.48911057497134175
+      }
+    ]
+  },
+  {
+    "drug_name": "Augmentin",
+    "event_term": "vomiting",
+    "mention_count": 1,
+    "max_confidence": 0.4648044954321552,
+    "avg_confidence": 0.4648044954321552,
+    "faers_known": true,
+    "faers_report_count": 1438,
+    "drilldowns": [
+      {
+        "review_id": 175473,
+        "rating": 5.0,
+        "context_text": "what's worse....the cellulitis infection or side effects of augmentin. Headache, gassiness, bloating, stomach upset from day one. Horrible vomiting on day 5. Thank goodness I only have 7 day Rx. Calling Dr t",
+        "distance": 70,
+        "same_sentence": false,
+        "confidence": 0.4648044954321552
+      }
+    ]
+  },
+  {
+    "drug_name": "Augmentin",
+    "event_term": "bloating",
+    "mention_count": 1,
+    "max_confidence": 0.46227606716057906,
+    "avg_confidence": 0.46227606716057906,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 175473,
+        "rating": 5.0,
+        "context_text": "what's worse....the cellulitis infection or side effects of augmentin. Headache, gassiness, bloating, stomach upset from day one. Horrible vomiting on day 5. Th",
+        "distance": 23,
+        "same_sentence": false,
+        "confidence": 0.46227606716057906
+      }
+    ]
+  },
+  {
+    "drug_name": "Reglan",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.4311606916379719,
+    "avg_confidence": 0.4311606916379719,
+    "faers_known": true,
+    "faers_report_count": 1802,
+    "drilldowns": [
+      {
+        "review_id": 154348,
+        "rating": 10.0,
+        "context_text": "\"I got prescribed the Reglan, for my nausea, and gastroparesis, and I only need to take two or three da",
+        "distance": 9,
+        "same_sentence": true,
+        "confidence": 0.4311606916379719
+      }
+    ]
+  },
+  {
+    "drug_name": "Saxenda",
+    "event_term": "nausea",
+    "mention_count": 1,
+    "max_confidence": 0.4239120597353172,
+    "avg_confidence": 0.4239120597353172,
+    "faers_known": true,
+    "faers_report_count": 1180,
+    "drilldowns": [
+      {
+        "review_id": 81933,
+        "rating": 10.0,
+        "context_text": "\"I've been on saxenda for 3 months now and I have lost 28 pounds and I feel great. I didn't feel good the first 6 weeks with nausea and I was tired often but now, no more side effect. I will",
+        "distance": 104,
+        "same_sentence": false,
+        "confidence": 0.4239120597353172
+      }
+    ]
+  },
+  {
+    "drug_name": "Topamax",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.4037782947523869,
+    "avg_confidence": 0.4037782947523869,
+    "faers_known": true,
+    "faers_report_count": 1883,
+    "drilldowns": [
+      {
+        "review_id": 194981,
+        "rating": 5.0,
+        "context_text": "ften experience, it was way too sedating when combined with Topamax. It wasn't uncommon for me to sleep twelve hours a day. The real problem with Keppra was the mood swings, depression, anger and suicidal thoughts. It's no secret that a link ex",
+        "distance": 107,
+        "same_sentence": false,
+        "confidence": 0.4037782947523869
+      }
+    ]
+  },
+  {
+    "drug_name": "Neurontin",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.3981527844844585,
+    "avg_confidence": 0.3981527844844585,
+    "faers_known": true,
+    "faers_report_count": 4936,
+    "drilldowns": [
+      {
+        "review_id": 96633,
+        "rating": 8.0,
+        "context_text": "ould not wish this on my worst enemy. I am praying that the Neurontin will help subside the \"attacks\" and the horrible pain associated with Trigeminal Neuralgia.\"",
+        "distance": 50,
+        "same_sentence": true,
+        "confidence": 0.3981527844844585
+      }
+    ]
+  },
+  {
+    "drug_name": "Diclofenac",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.3908846334471088,
+    "avg_confidence": 0.3908846334471088,
+    "faers_known": true,
+    "faers_report_count": 13887,
+    "drilldowns": [
+      {
+        "review_id": 164419,
+        "rating": 6.0,
+        "context_text": "tarted on Meloxicam 15mg and it did nothing. Was in so much pain in my knees that i called my Dr. and he prescribed Diclofenac sodium DM 75 mg twice a day. I have been on this med for 5",
+        "distance": 52,
+        "same_sentence": false,
+        "confidence": 0.3908846334471088
+      }
+    ]
+  },
+  {
+    "drug_name": "Adderall",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.37398410084011546,
+    "avg_confidence": 0.37398410084011546,
+    "faers_known": true,
+    "faers_report_count": 2020,
+    "drilldowns": [
+      {
+        "review_id": 88427,
+        "rating": 10.0,
+        "context_text": "l disease, fibro, and arthritis. I had to give in to taking pain meds which interfered with my Adderall dosage. I currently take 40mg. I have found this dose ineff",
+        "distance": 31,
+        "same_sentence": true,
+        "confidence": 0.37398410084011546
+      }
+    ]
+  },
+  {
+    "drug_name": "Gianvi",
+    "event_term": "weight gain",
+    "mention_count": 1,
+    "max_confidence": 0.37084526100695586,
+    "avg_confidence": 0.37084526100695586,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 111830,
+        "rating": 9.0,
+        "context_text": "\"I LOVE GIANVI! No mood swings, no weight gain, it's helped my acne, it controls my appetite, and my breas",
+        "distance": 21,
+        "same_sentence": false,
+        "confidence": 0.37084526100695586
+      }
+    ]
+  },
+  {
+    "drug_name": "Montelukast",
+    "event_term": "allergy",
+    "mention_count": 1,
+    "max_confidence": 0.36835972198734124,
+    "avg_confidence": 0.36835972198734124,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 120429,
+        "rating": 10.0,
+        "context_text": "ting and wheezing. I was on two different inhalers and anti allergy tablets. After my third course of steroid tablets I was put on Montelukast and also Seratide Evohaler. I have been on this medication.",
+        "distance": 64,
+        "same_sentence": false,
+        "confidence": 0.36835972198734124
+      }
+    ]
+  },
+  {
+    "drug_name": "Pradaxa",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.3670755478437746,
+    "avg_confidence": 0.3670755478437746,
+    "faers_known": true,
+    "faers_report_count": 661,
+    "drilldowns": [
+      {
+        "review_id": 58851,
+        "rating": 9.0,
+        "context_text": "kly blood tests. (5) Your joints will ache after 90 days on Pradaxa (6) Vein pain is common.\"",
+        "distance": 10,
+        "same_sentence": true,
+        "confidence": 0.3670755478437746
+      }
+    ]
+  },
+  {
+    "drug_name": "Kariva",
+    "event_term": "cramps",
+    "mention_count": 1,
+    "max_confidence": 0.36045357649668186,
+    "avg_confidence": 0.36045357649668186,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 167994,
+        "rating": 9.0,
+        "context_text": "\"I have been taking Kariva for about 8 months, and so far I love it. My skin has cleared up, I have less cramps and far less moodiness before my period. Also, my periods a",
+        "distance": 79,
+        "same_sentence": false,
+        "confidence": 0.36045357649668186
+      }
+    ]
+  },
+  {
+    "drug_name": "Flagyl",
+    "event_term": "diarrhea",
+    "mention_count": 1,
+    "max_confidence": 0.35827071107528186,
+    "avg_confidence": 0.35827071107528186,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 125625,
+        "rating": 9.0,
+        "context_text": "yed in the hospital for 3 days...I started taking Cipro and Flagyl. Only side effect is diarrhea, hard to manage when you work fulltime...Medication does wo",
+        "distance": 22,
+        "same_sentence": false,
+        "confidence": 0.35827071107528186
+      }
+    ]
+  },
+  {
+    "drug_name": "Gianvi",
+    "event_term": "acne",
+    "mention_count": 1,
+    "max_confidence": 0.35802567869010493,
+    "avg_confidence": 0.35802567869010493,
+    "faers_known": true,
+    "faers_report_count": 19,
+    "drilldowns": [
+      {
+        "review_id": 111830,
+        "rating": 9.0,
+        "context_text": "\"I LOVE GIANVI! No mood swings, no weight gain, it's helped my acne, it controls my appetite, and my breasts have actually gott",
+        "distance": 49,
+        "same_sentence": false,
+        "confidence": 0.35802567869010493
+      }
+    ]
+  },
+  {
+    "drug_name": "Topamax",
+    "event_term": "diarrhea",
+    "mention_count": 1,
+    "max_confidence": 0.35042044740549694,
+    "avg_confidence": 0.35042044740549694,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 222853,
+        "rating": 10.0,
+        "context_text": "\"Began taking Topamax in 2006. Before starting on Topamax migraines were lasting 4-5 days after onset; and frequency of approximately 3 times per month. I experienced some diarrhea which subsided after breaking dosage up throughout the day",
+        "distance": 115,
+        "same_sentence": false,
+        "confidence": 0.35042044740549694
+      }
+    ]
+  },
+  {
+    "drug_name": "Fetzima",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.35009596037315754,
+    "avg_confidence": 0.35009596037315754,
+    "faers_known": true,
+    "faers_report_count": 109,
+    "drilldowns": [
+      {
+        "review_id": 118433,
+        "rating": 10.0,
+        "context_text": "through the grief but I could NOT have done it without the Fetzima. It helped with anxiety and my deperession.\"",
+        "distance": 17,
+        "same_sentence": false,
+        "confidence": 0.35009596037315754
+      }
+    ]
+  },
+  {
+    "drug_name": "Topamax",
+    "event_term": "migraine",
+    "mention_count": 1,
+    "max_confidence": 0.3464309781304862,
+    "avg_confidence": 0.3464309781304862,
+    "faers_known": true,
+    "faers_report_count": 2250,
+    "drilldowns": [
+      {
+        "review_id": 222853,
+        "rating": 10.0,
+        "context_text": "o have the migraines. I experience 1-2 migraines quarterly. Topamax has been a life-saver for me. I had tried many other migraine preventatives to no avail.\"",
+        "distance": 54,
+        "same_sentence": false,
+        "confidence": 0.3464309781304862
+      }
+    ]
+  },
+  {
+    "drug_name": "Kariva",
+    "event_term": "weight gain",
+    "mention_count": 1,
+    "max_confidence": 0.3463090267981109,
+    "avg_confidence": 0.3463090267981109,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 167994,
+        "rating": 9.0,
+        "context_text": "ly negative is I have gained about 15 pounds since starting Kariva (much of which went straight to my breasts). This weight gain could however be from the stress of college and a new boyfr",
+        "distance": 51,
+        "same_sentence": false,
+        "confidence": 0.3463090267981109
+      }
+    ]
+  },
+  {
+    "drug_name": "Elavil",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.3385048632677931,
+    "avg_confidence": 0.3385048632677931,
+    "faers_known": true,
+    "faers_report_count": 1078,
+    "drilldowns": [
+      {
+        "review_id": 169648,
+        "rating": 10.0,
+        "context_text": "\"I have been on Elavil for 7 months now. I take 20mg every night for severe pain in my shoulders, arms and neck and also for depression. It'",
+        "distance": 54,
+        "same_sentence": false,
+        "confidence": 0.3385048632677931
+      }
+    ]
+  },
+  {
+    "drug_name": "Linzess",
+    "event_term": "diarrhea",
+    "mention_count": 1,
+    "max_confidence": 0.3376238113156358,
+    "avg_confidence": 0.3376238113156358,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 210314,
+        "rating": 10.0,
+        "context_text": "ions for my heart and it has gotten worse. I've been taking Linzess for two months now and it's a miracle drug at least for me. Sure, I get some diarrhea but if you suffer from chronic constipation that is a welco",
+        "distance": 78,
+        "same_sentence": false,
+        "confidence": 0.3376238113156358
+      }
+    ]
+  },
+  {
+    "drug_name": "Estradiol",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.3328215586145474,
+    "avg_confidence": 0.3328215586145474,
+    "faers_known": true,
+    "faers_report_count": 3068,
+    "drilldowns": [
+      {
+        "review_id": 223087,
+        "rating": 5.0,
+        "context_text": "for 3 days, then 4 mg which quickly brought my non existent estradiol levels back to normal and stopped the horrible joint pains and anxiety. I had to lower the dose to 2 mg and even that is making me",
+        "distance": 64,
+        "same_sentence": true,
+        "confidence": 0.3328215586145474
+      }
+    ]
+  },
+  {
+    "drug_name": "Tramadol",
+    "event_term": "blurred vision",
+    "mention_count": 1,
+    "max_confidence": 0.32983273428183,
+    "avg_confidence": 0.32983273428183,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 34131,
+        "rating": 9.0,
+        "context_text": "was most intense. The most troubling side effect for me is blurred vision. I sleep well after taking the Tramadol and am relatively pain-free for about 6 hours. However, no",
+        "distance": 32,
+        "same_sentence": false,
+        "confidence": 0.32983273428183
+      }
+    ]
+  },
+  {
+    "drug_name": "Topamax",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.3298105092056659,
+    "avg_confidence": 0.3298105092056659,
+    "faers_known": true,
+    "faers_report_count": 2411,
+    "drilldowns": [
+      {
+        "review_id": 29502,
+        "rating": 5.0,
+        "context_text": "r Zonegran (zonisamide). It is in the same class of drug as topamax, and does many of the same things. Its labeled use is an anti-convulsant, but the psychiatric and pain management clinic I go to uses it off-label for a number of",
+        "distance": 99,
+        "same_sentence": false,
+        "confidence": 0.3298105092056659
+      }
+    ]
+  },
+  {
+    "drug_name": "Valium",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.3295050520472503,
+    "avg_confidence": 0.3295050520472503,
+    "faers_known": true,
+    "faers_report_count": 1859,
+    "drilldowns": [
+      {
+        "review_id": 174043,
+        "rating": 10.0,
+        "context_text": "5 years old. My nurse practitioner is trying to wean me off Valium after taking it ( 5 mgs) since I was 23..that's 43 years. It has been doing it's job for me. It gave me back my life. I have extreme anxiety disorders. My original physician gave me no hassle. He died",
+        "distance": 134,
+        "same_sentence": false,
+        "confidence": 0.3295050520472503
+      }
+    ]
+  },
+  {
+    "drug_name": "Methadone",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.329231366443861,
+    "avg_confidence": 0.329231366443861,
+    "faers_known": true,
+    "faers_report_count": 4090,
+    "drilldowns": [
+      {
+        "review_id": 23029,
+        "rating": 10.0,
+        "context_text": "as addicted to opiate's for years and eventually prescribed methadone to relieve chronic pain that was combined with opiate addiction. This medicine save",
+        "distance": 20,
+        "same_sentence": true,
+        "confidence": 0.329231366443861
+      }
+    ]
+  },
+  {
+    "drug_name": "Soma",
+    "event_term": "cramps",
+    "mention_count": 1,
+    "max_confidence": 0.3274740686103722,
+    "avg_confidence": 0.3274740686103722,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 149927,
+        "rating": 10.0,
+        "context_text": "k surgury 3 times and have nerve damage that will not heal, soma helps in many ways relaxation helps me sleep and no muscle cramps hope my doctor will see fit to put me back on them I hurt s",
+        "distance": 60,
+        "same_sentence": true,
+        "confidence": 0.3274740686103722
+      }
+    ]
+  },
+  {
+    "drug_name": "Plan B",
+    "event_term": "cramps",
+    "mention_count": 1,
+    "max_confidence": 0.32402517028428696,
+    "avg_confidence": 0.32402517028428696,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 67606,
+        "rating": 7.0,
+        "context_text": "p of blood. Over a week, the cramps turn into more like PMS cramps and I have my period 13 days after taking Plan B. That's also about how many pregnancy tests I took. HAPPY E",
+        "distance": 43,
+        "same_sentence": true,
+        "confidence": 0.32402517028428696
+      }
+    ]
+  },
+  {
+    "drug_name": "Meloxicam",
+    "event_term": "back pain",
+    "mention_count": 1,
+    "max_confidence": 0.3223783446151309,
+    "avg_confidence": 0.3223783446151309,
+    "faers_known": true,
+    "faers_report_count": 1995,
+    "drilldowns": [
+      {
+        "review_id": 171881,
+        "rating": 9.0,
+        "context_text": "\"knee and back pain: I have been using meloxicam for about 2 weeks and I can see very much improvement of th",
+        "distance": 20,
+        "same_sentence": true,
+        "confidence": 0.3223783446151309
+      }
+    ]
+  },
+  {
+    "drug_name": "Doxepin",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.3221631844016344,
+    "avg_confidence": 0.3221631844016344,
+    "faers_known": true,
+    "faers_report_count": 728,
+    "drilldowns": [
+      {
+        "review_id": 132690,
+        "rating": 9.0,
+        "context_text": "\"Generic doxepin (25mg) helped wonderfully with my insomnia...at first. It's great for short-term use because it truly",
+        "distance": 35,
+        "same_sentence": true,
+        "confidence": 0.3221631844016344
+      }
+    ]
+  },
+  {
+    "drug_name": "Implanon",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.32169952811208735,
+    "avg_confidence": 0.32169952811208735,
+    "faers_known": true,
+    "faers_report_count": 142,
+    "drilldowns": [
+      {
+        "review_id": 107529,
+        "rating": 9.0,
+        "context_text": "try and see what works best for you and your body. I got my Implanon in January of 2010, a few months after having my son. Insertion was SUPER easy, the anxiety was the worst part. I do have spot bleeding every few weeks",
+        "distance": 85,
+        "same_sentence": false,
+        "confidence": 0.32169952811208735
+      }
+    ]
+  },
+  {
+    "drug_name": "Humira",
+    "event_term": "fatigue",
+    "mention_count": 1,
+    "max_confidence": 0.31947861291473784,
+    "avg_confidence": 0.31947861291473784,
+    "faers_known": true,
+    "faers_report_count": 38398,
+    "drilldowns": [
+      {
+        "review_id": 226150,
+        "rating": 9.0,
+        "context_text": "y latest infusion yesterday. It just started to kick in. My fatigue is slot nonexistent and I have the energy that I used to have with Humira.\"",
+        "distance": 68,
+        "same_sentence": true,
+        "confidence": 0.31947861291473784
+      }
+    ]
+  },
+  {
+    "drug_name": "Carbamazepine",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.31719286073116876,
+    "avg_confidence": 0.31719286073116876,
+    "faers_known": true,
+    "faers_report_count": 1424,
+    "drilldowns": [
+      {
+        "review_id": 105256,
+        "rating": 8.0,
+        "context_text": "find out I'm not dying of a brain tumor or something) - the pain is horrific. I've been on the generic form of Tegretol (Carbamazepine) 100 mg 3x per day for 3 weeks. I still have episodes of pa",
+        "distance": 57,
+        "same_sentence": false,
+        "confidence": 0.31719286073116876
+      }
+    ]
+  },
+  {
+    "drug_name": "Plan B",
+    "event_term": "bloating",
+    "mention_count": 1,
+    "max_confidence": 0.3136491522375559,
+    "avg_confidence": 0.3136491522375559,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 67606,
+        "rating": 7.0,
+        "context_text": "breakout. A week passes and I start having odd cramping and bloating. Not a drop of blood. Over a week, the cramps turn into more like PMS cramps and I have my period 13 days after taking Plan B. That's also about how many pregnancy tests I took. HAPPY E",
+        "distance": 120,
+        "same_sentence": false,
+        "confidence": 0.3136491522375559
+      }
+    ]
+  },
+  {
+    "drug_name": "Clorazepate",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.3134791713600437,
+    "avg_confidence": 0.3134791713600437,
+    "faers_known": true,
+    "faers_report_count": 126,
+    "drilldowns": [
+      {
+        "review_id": 190964,
+        "rating": 10.0,
+        "context_text": "een on it so long it lost some of it's effectiveness, or my anxiety and panic attacks got worse due to a tragedy. But I switched to Clorazepate and I cannot believe how much better I feel. I took it befo",
+        "distance": 65,
+        "same_sentence": false,
+        "confidence": 0.3134791713600437
+      }
+    ]
+  },
+  {
+    "drug_name": "Propranolol",
+    "event_term": "migraine",
+    "mention_count": 1,
+    "max_confidence": 0.3133261330817714,
+    "avg_confidence": 0.3133261330817714,
+    "faers_known": true,
+    "faers_report_count": 1415,
+    "drilldowns": [
+      {
+        "review_id": 204965,
+        "rating": 9.0,
+        "context_text": "\"This is my emergency migraine medicine. I am on propranolol daily, and take rizatriptan when I have an actual migraine.",
+        "distance": 19,
+        "same_sentence": false,
+        "confidence": 0.3133261330817714
+      }
+    ]
+  },
+  {
+    "drug_name": "Pristiq",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.31219887292551374,
+    "avg_confidence": 0.31219887292551374,
+    "faers_known": true,
+    "faers_report_count": 943,
+    "drilldowns": [
+      {
+        "review_id": 197702,
+        "rating": 10.0,
+        "context_text": "with pain everyday to the point of not wanting to live. My pain management Doctor prescribed Pristiq along with epidural procedures for pain. Within the first d",
+        "distance": 30,
+        "same_sentence": true,
+        "confidence": 0.31219887292551374
+      }
+    ]
+  },
+  {
+    "drug_name": "Toradol",
+    "event_term": "migraine",
+    "mention_count": 1,
+    "max_confidence": 0.3118961502231964,
+    "avg_confidence": 0.3118961502231964,
+    "faers_known": true,
+    "faers_report_count": 228,
+    "drilldowns": [
+      {
+        "review_id": 204965,
+        "rating": 9.0,
+        "context_text": "elp, and I have to go to my doctor for an emergency shot of toradol. I can have a migraine so bad that I can't open my eyes or speak, but this takes c",
+        "distance": 15,
+        "same_sentence": false,
+        "confidence": 0.3118961502231964
+      }
+    ]
+  },
+  {
+    "drug_name": "Valium",
+    "event_term": "tremor",
+    "mention_count": 1,
+    "max_confidence": 0.31178346369465787,
+    "avg_confidence": 0.31178346369465787,
+    "faers_known": true,
+    "faers_report_count": 952,
+    "drilldowns": [
+      {
+        "review_id": 181898,
+        "rating": 9.0,
+        "context_text": "\"I had struggled with Benign Essential Tremor for about 7 years (post-trauma), with shaky hands, stuttered speech, etc. For years I was given Valium or Xanax to treat it. In an effort to make a career change,",
+        "distance": 97,
+        "same_sentence": false,
+        "confidence": 0.31178346369465787
+      }
+    ]
+  },
+  {
+    "drug_name": "Norco",
+    "event_term": "back pain",
+    "mention_count": 1,
+    "max_confidence": 0.31164291097650293,
+    "avg_confidence": 0.31164291097650293,
+    "faers_known": true,
+    "faers_report_count": 1409,
+    "drilldowns": [
+      {
+        "review_id": 57398,
+        "rating": 9.0,
+        "context_text": "\"I fell over a year ago and have had chronic back pain ever since. I have bulging discs in L3,4 and 5, degenerating discs, and spinal stenosis. I have tried Norco, which no longer works. I recently tried Nucynta (no pain r",
+        "distance": 103,
+        "same_sentence": false,
+        "confidence": 0.31164291097650293
+      }
+    ]
+  },
+  {
+    "drug_name": "ParaGard",
+    "event_term": "cramps",
+    "mention_count": 1,
+    "max_confidence": 0.3110646186046237,
+    "avg_confidence": 0.3110646186046237,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 188644,
+        "rating": 10.0,
+        "context_text": "oy and, well, just aren't the same. The only thing left was ParaGard. Yes, like many others, my periods started out horrendous, but eventually evened out over a year. Cramps, expect to take some ibuprofen and then maybe some acetamin",
+        "distance": 99,
+        "same_sentence": false,
+        "confidence": 0.3110646186046237
+      }
+    ]
+  },
+  {
+    "drug_name": "Zoloft",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.30971820074937295,
+    "avg_confidence": 0.30971820074937295,
+    "faers_known": true,
+    "faers_report_count": 4723,
+    "drilldowns": [
+      {
+        "review_id": 118807,
+        "rating": 10.0,
+        "context_text": "t this website 5 or so months ago trying to find reviews on Zoloft and I must admit it scared me to even try it. I have been struggling with anxiety/panic disorder since the age of 13. (I am now 19) It would",
+        "distance": 75,
+        "same_sentence": false,
+        "confidence": 0.30971820074937295
+      }
+    ]
+  },
+  {
+    "drug_name": "Escitalopram",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.30942244583963197,
+    "avg_confidence": 0.30942244583963197,
+    "faers_known": true,
+    "faers_report_count": 2839,
+    "drilldowns": [
+      {
+        "review_id": 141486,
+        "rating": 8.0,
+        "context_text": "d finally coming to terms that I have both. I have seasonal depression. I tried several other big name medication since I came to terms with my depress.and anxi. Escitalopram has made a huge change in the pass few weeks of taking it.",
+        "distance": 92,
+        "same_sentence": false,
+        "confidence": 0.30942244583963197
+      }
+    ]
+  },
+  {
+    "drug_name": "Hydroxyzine",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.30906478631095713,
+    "avg_confidence": 0.30906478631095713,
+    "faers_known": true,
+    "faers_report_count": 2345,
+    "drilldowns": [
+      {
+        "review_id": 184109,
+        "rating": 10.0,
+        "context_text": "\"I quit using meth a year ago and have had random anxiety, panic attacks, and an insane racing heart all the time. Xanax and benzos make me way uncomfortable so my Dr prescribed me Hydroxyzine. It works AMAZING for me. If you can get the pressed pills",
+        "distance": 124,
+        "same_sentence": false,
+        "confidence": 0.30906478631095713
+      }
+    ]
+  },
+  {
+    "drug_name": "Enbrel",
+    "event_term": "fatigue",
+    "mention_count": 1,
+    "max_confidence": 0.3039052388126734,
+    "avg_confidence": 0.3039052388126734,
+    "faers_known": true,
+    "faers_report_count": 29729,
+    "drilldowns": [
+      {
+        "review_id": 137728,
+        "rating": 9.0,
+        "context_text": "oticing my feet hurting, one knee and by shoulders and very fatigue . I'm praying that the medicine is still working. It's been exactly a yr since I started the enbrel.\"",
+        "distance": 94,
+        "same_sentence": false,
+        "confidence": 0.3039052388126734
+      }
+    ]
+  },
+  {
+    "drug_name": "Senna",
+    "event_term": "bloating",
+    "mention_count": 1,
+    "max_confidence": 0.30363431399533797,
+    "avg_confidence": 0.30363431399533797,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 215379,
+        "rating": 10.0,
+        "context_text": "tment for constipation so bad I'd feel sick. I take 8 mg of senna at night and it works wonders in 8 hours. Most importantly, it doesn't give me severe bloating which every other single laxative has in the past. I also t",
+        "distance": 87,
+        "same_sentence": false,
+        "confidence": 0.30363431399533797
+      }
+    ]
+  },
+  {
+    "drug_name": "Drysol",
+    "event_term": "sweating",
+    "mention_count": 1,
+    "max_confidence": 0.3002832781732847,
+    "avg_confidence": 0.3002832781732847,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 221221,
+        "rating": 10.0,
+        "context_text": "ce a day. I been dry all day long. Yes I am so thankful for Drysol save my life. I became so scared to go out and party or have a good time because of my sweating condition. Now I'm sweat free and happy as ever! \"",
+        "distance": 88,
+        "same_sentence": false,
+        "confidence": 0.3002832781732847
+      }
+    ]
+  },
+  {
+    "drug_name": "ParaGard",
+    "event_term": "hair loss",
+    "mention_count": 1,
+    "max_confidence": 0.29865529638838323,
+    "avg_confidence": 0.29865529638838323,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 188491,
+        "rating": 10.0,
+        "context_text": "ting my ParaGard in after reading a lot of reviews. I chose ParaGard because it is hormone free as I was having not great experiences with other pill forms of birth control including hair loss, as well as my thyroid acting up. I went to PP to get the I",
+        "distance": 115,
+        "same_sentence": true,
+        "confidence": 0.29865529638838323
+      }
+    ]
+  },
+  {
+    "drug_name": "Ortho Tri-Cyclen",
+    "event_term": "acne",
+    "mention_count": 1,
+    "max_confidence": 0.2979423495291917,
+    "avg_confidence": 0.2979423495291917,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 133196,
+        "rating": 9.0,
+        "context_text": "first birth control I've ever been on. My doctor prescribed Ortho Tri-Cyclen to help control my acne, but because of my insurance I was given Tri-Sprintec. I ju",
+        "distance": 20,
+        "same_sentence": true,
+        "confidence": 0.2979423495291917
+      }
+    ]
+  },
+  {
+    "drug_name": "Prozac",
+    "event_term": "weight gain",
+    "mention_count": 1,
+    "max_confidence": 0.29653712608614224,
+    "avg_confidence": 0.29653712608614224,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 95762,
+        "rating": 10.0,
+        "context_text": "150mg... lost weight, great antidepressant I'm on 60mg's of Prozac. Works very well too but thinking of going back to Zoloft because of weight gain, but I give it 10. Great medicine.\"",
+        "distance": 70,
+        "same_sentence": false,
+        "confidence": 0.29653712608614224
+      }
+    ]
+  },
+  {
+    "drug_name": "Amethia",
+    "event_term": "acne",
+    "mention_count": 1,
+    "max_confidence": 0.2957607185046897,
+    "avg_confidence": 0.2957607185046897,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 156465,
+        "rating": 10.0,
+        "context_text": "ve nothing but great results from these pills, I was put on Amethia when I was 15 for very heavy and extremely painful periods so bad I would live on a heating pad for a week and miss school/work a few days each month) I've been taking it for 8 years now and have not had any noticeable side effects, no spotting, moodiness, weight gain or acne. My periods are much lighter and shorter, much more managea",
+        "distance": 273,
+        "same_sentence": true,
+        "confidence": 0.2957607185046897
+      }
+    ]
+  },
+  {
+    "drug_name": "Amethia",
+    "event_term": "weight gain",
+    "mention_count": 1,
+    "max_confidence": 0.2957607185046897,
+    "avg_confidence": 0.2957607185046897,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 156465,
+        "rating": 10.0,
+        "context_text": "ve nothing but great results from these pills, I was put on Amethia when I was 15 for very heavy and extremely painful periods so bad I would live on a heating pad for a week and miss school/work a few days each month) I've been taking it for 8 years now and have not had any noticeable side effects, no spotting, moodiness, weight gain or acne. My periods are much lighter and shorter, much more",
+        "distance": 258,
+        "same_sentence": true,
+        "confidence": 0.2957607185046897
+      }
+    ]
+  },
+  {
+    "drug_name": "Cialis",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.29559605365056874,
+    "avg_confidence": 0.29559605365056874,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 156080,
+        "rating": 9.0,
+        "context_text": "d trouble sustaining in certain positions and probably some anxiety mixed in there. Cialis works a treat, almost too well! Have to try not to get hard",
+        "distance": 17,
+        "same_sentence": true,
+        "confidence": 0.29559605365056874
+      }
+    ]
+  },
+  {
+    "drug_name": "Zoloft",
+    "event_term": "weight gain",
+    "mention_count": 1,
+    "max_confidence": 0.29510370559816923,
+    "avg_confidence": 0.29510370559816923,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 95762,
+        "rating": 10.0,
+        "context_text": "f Prozac. Works very well too but thinking of going back to Zoloft because of weight gain, but I give it 10. Great medicine.\"",
+        "distance": 12,
+        "same_sentence": true,
+        "confidence": 0.29510370559816923
+      }
+    ]
+  },
+  {
+    "drug_name": "Trazodone",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.2940869247498049,
+    "avg_confidence": 0.2940869247498049,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 231242,
+        "rating": 9.0,
+        "context_text": "myalgia. Not getting enough sleep and waking up with severe pain when trying to sleep. My doctor started me with 50 MG of trazodone taking 1/2 tablet at bedtime. This is the first week and it",
+        "distance": 58,
+        "same_sentence": false,
+        "confidence": 0.2940869247498049
+      }
+    ]
+  },
+  {
+    "drug_name": "Sertraline",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.2929667646315289,
+    "avg_confidence": 0.2929667646315289,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 64872,
+        "rating": 8.0,
+        "context_text": "\"I've struggled with anxiety & depression my entire life, & I was wary of starting sertraline(at age 20) but 50mg a day has changed me for the better. I'",
+        "distance": 42,
+        "same_sentence": true,
+        "confidence": 0.2929667646315289
+      }
+    ]
+  },
+  {
+    "drug_name": "Lexapro",
+    "event_term": "dizziness",
+    "mention_count": 1,
+    "max_confidence": 0.29271861892881273,
+    "avg_confidence": 0.29271861892881273,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 204538,
+        "rating": 9.0,
+        "context_text": "t's no Xanax, but it has helped me much more then Paxil and Lexapro did. This works well for me, and I have no issues taking it for the rest of my life. I do get some increased hunger and minor dizziness after each dose for about 15 minutes, but that beats being",
+        "distance": 127,
+        "same_sentence": false,
+        "confidence": 0.29271861892881273
+      }
+    ]
+  },
+  {
+    "drug_name": "Paxil",
+    "event_term": "dizziness",
+    "mention_count": 1,
+    "max_confidence": 0.29271861892881273,
+    "avg_confidence": 0.29271861892881273,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 204538,
+        "rating": 9.0,
+        "context_text": "t first. It's no Xanax, but it has helped me much more then Paxil and Lexapro did. This works well for me, and I have no issues taking it for the rest of my life. I do get some increased hunger and minor dizziness after each dose for about 15 minutes, but that beats being",
+        "distance": 139,
+        "same_sentence": false,
+        "confidence": 0.29271861892881273
+      }
+    ]
+  },
+  {
+    "drug_name": "Skyla",
+    "event_term": "back pain",
+    "mention_count": 1,
+    "max_confidence": 0.2922089011723591,
+    "avg_confidence": 0.2922089011723591,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 166660,
+        "rating": 10.0,
+        "context_text": "y period cramping is on. the only thing bothering me is the back pain so far. Some days I have spotting, others nothing at all. I honestly forget I have Skyla in\"",
+        "distance": 84,
+        "same_sentence": false,
+        "confidence": 0.2922089011723591
+      }
+    ]
+  },
+  {
+    "drug_name": "Toradol",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.2884333115533453,
+    "avg_confidence": 0.2884333115533453,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 205005,
+        "rating": 7.0,
+        "context_text": "ter different meds, that did not work, he gave me a shot of Toradol, I was amazed when it took effect! For the first time in a long time my whole body felt pain free. You would think miracle medicine, right? Well, it was",
+        "distance": 89,
+        "same_sentence": false,
+        "confidence": 0.2884333115533453
+      }
+    ]
+  },
+  {
+    "drug_name": "Prozac",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.2868195202491685,
+    "avg_confidence": 0.2868195202491685,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 181675,
+        "rating": 10.0,
+        "context_text": "d and given electric shock treatments for a month. Then the depression returned in 1982(same year of menopause). My psychiatrist prescribed Elavil, then Palimor, and then Prozac. I am now 81 and take the same dosage. Still enjoying husba",
+        "distance": 101,
+        "same_sentence": false,
+        "confidence": 0.2868195202491685
+      }
+    ]
+  },
+  {
+    "drug_name": "Abilify",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.2844203642147853,
+    "avg_confidence": 0.2844203642147853,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 118807,
+        "rating": 10.0,
+        "context_text": "most every medication out there from Celxa, Paxil, Lexapro, Abilify and many more. All of them made me feel emotionless. Yeah, the anxiety was gone but so was all my other emotions. I went a year wi",
+        "distance": 64,
+        "same_sentence": false,
+        "confidence": 0.2844203642147853
+      }
+    ]
+  },
+  {
+    "drug_name": "Xodol",
+    "event_term": "pain",
+    "mention_count": 1,
+    "max_confidence": 0.2807548324960346,
+    "avg_confidence": 0.2807548324960346,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 78087,
+        "rating": 10.0,
+        "context_text": "\"I have kidney and liver problems. So far this is the best pain medicine that I have found with the least amount of Tylenol or Ibuprofen. Xodol has half the Tylenol than Lortab so it is easier on my live",
+        "distance": 75,
+        "same_sentence": true,
+        "confidence": 0.2807548324960346
+      }
+    ]
+  },
+  {
+    "drug_name": "Tri-Sprintec",
+    "event_term": "acne",
+    "mention_count": 1,
+    "max_confidence": 0.2798326001147927,
+    "avg_confidence": 0.2798326001147927,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 133196,
+        "rating": 9.0,
+        "context_text": "n. My doctor prescribed Ortho Tri-Cyclen to help control my acne, but because of my insurance I was given Tri-Sprintec. I just started my second week and there have been NO side",
+        "distance": 42,
+        "same_sentence": true,
+        "confidence": 0.2798326001147927
+      }
+    ]
+  },
+  {
+    "drug_name": "Triavil",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.2713927745616563,
+    "avg_confidence": 0.2713927745616563,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 86719,
+        "rating": 9.0,
+        "context_text": "as in my early 20s I was having a great deal of anxiety and depression. This caused me to have physical problems as well such as GI problems and headaches and even some insomnia. My M.D. prescribed Triavil 4mg Trilafon / 10mg Elavil. This was many years ago and I r",
+        "distance": 128,
+        "same_sentence": false,
+        "confidence": 0.2713927745616563
+      }
+    ]
+  },
+  {
+    "drug_name": "Bupropion",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.2642306193958321,
+    "avg_confidence": 0.2642306193958321,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 225611,
+        "rating": 10.0,
+        "context_text": "\"Tried Bupropion SR generic first, worked well for depression and rid me of my feelings of despair and hopelessness but i",
+        "distance": 35,
+        "same_sentence": true,
+        "confidence": 0.2642306193958321
+      }
+    ]
+  },
+  {
+    "drug_name": "Codeine",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.26393788296982773,
+    "avg_confidence": 0.26393788296982773,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 4189,
+        "rating": 10.0,
+        "context_text": "effective. I have osteoarthritis and can be pain free with Codeine. It is more effective with Ibuprofen. ALSO profoundly lifts depression due to chronic pain and makes such a better life day to day",
+        "distance": 61,
+        "same_sentence": false,
+        "confidence": 0.26393788296982773
+      }
+    ]
+  },
+  {
+    "drug_name": "Toradol",
+    "event_term": "bloating",
+    "mention_count": 1,
+    "max_confidence": 0.2625654991131013,
+    "avg_confidence": 0.2625654991131013,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 205005,
+        "rating": 7.0,
+        "context_text": "owever, the side effects of constipation and upset stomach, bloating, heartburn, not urinating enough, the medicine scared me (he also gave me the Toradol pills). I have an appoinment with my doctor tomorrow and I",
+        "distance": 79,
+        "same_sentence": true,
+        "confidence": 0.2625654991131013
+      }
+    ]
+  },
+  {
+    "drug_name": "Toradol",
+    "event_term": "heartburn",
+    "mention_count": 1,
+    "max_confidence": 0.2625654991131013,
+    "avg_confidence": 0.2625654991131013,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 205005,
+        "rating": 7.0,
+        "context_text": "e side effects of constipation and upset stomach, bloating, heartburn, not urinating enough, the medicine scared me (he also gave me the Toradol pills). I have an appoinment with my doctor tomorrow and I",
+        "distance": 68,
+        "same_sentence": true,
+        "confidence": 0.2625654991131013
+      }
+    ]
+  },
+  {
+    "drug_name": "Pristiq",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.25940322594766413,
+    "avg_confidence": 0.25940322594766413,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 205463,
+        "rating": 9.0,
+        "context_text": "ver two years due to a job change and move, I suffered many anxiety/panic attacks. One of them landed me in the ER. I was then diagnosed with depression. I was put on Pristiq and with time it started working. I took the medication for",
+        "distance": 100,
+        "same_sentence": false,
+        "confidence": 0.25940322594766413
+      }
+    ]
+  },
+  {
+    "drug_name": "Biaxin",
+    "event_term": "allergy",
+    "mention_count": 1,
+    "max_confidence": 0.259276599335073,
+    "avg_confidence": 0.259276599335073,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 180963,
+        "rating": 10.0,
+        "context_text": "he last 20 years I have tried everything including surgery, allergy shots, and many different types of antibiotics. Since I am allergic to Penicillin I have limited chocies, but think I have tried them all. Biaxin is the only thing that works for me.\"",
+        "distance": 140,
+        "same_sentence": false,
+        "confidence": 0.259276599335073
+      }
+    ]
+  },
+  {
+    "drug_name": "Triavil",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.2580620918272971,
+    "avg_confidence": 0.2580620918272971,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 86719,
+        "rating": 9.0,
+        "context_text": "ems as well such as GI problems and headaches and even some insomnia. My M.D. prescribed Triavil 4mg Trilafon / 10mg Elavil. This was many years ago and I r",
+        "distance": 21,
+        "same_sentence": false,
+        "confidence": 0.2580620918272971
+      }
+    ]
+  },
+  {
+    "drug_name": "Elavil",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.2548094888749678,
+    "avg_confidence": 0.2548094888749678,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 86719,
+        "rating": 9.0,
+        "context_text": "ems as well such as GI problems and headaches and even some insomnia. My M.D. prescribed Triavil 4mg Trilafon / 10mg Elavil. This was many years ago and I remember that it had a very",
+        "distance": 49,
+        "same_sentence": false,
+        "confidence": 0.2548094888749678
+      }
+    ]
+  },
+  {
+    "drug_name": "Lexapro",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.25150147461949823,
+    "avg_confidence": 0.25150147461949823,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 140734,
+        "rating": 9.0,
+        "context_text": "tter as I'm able to cope with life and definitely recommend Lexapro. Probably the only side effect is yawning and sleepiness but that's so much better than insomnia.\"",
+        "distance": 89,
+        "same_sentence": false,
+        "confidence": 0.25150147461949823
+      }
+    ]
+  },
+  {
+    "drug_name": "Toradol",
+    "event_term": "constipation",
+    "mention_count": 1,
+    "max_confidence": 0.2508422662604196,
+    "avg_confidence": 0.2508422662604196,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 205005,
+        "rating": 7.0,
+        "context_text": "medicine, right? Well, it was however, the side effects of constipation and upset stomach, bloating, heartburn, not urinating enough, the medicine scared me (he also gave me the Toradol pills). I have an appoinment with my doctor tomorrow and I",
+        "distance": 107,
+        "same_sentence": true,
+        "confidence": 0.2508422662604196
+      }
+    ]
+  },
+  {
+    "drug_name": "Triavil",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.22670951559245567,
+    "avg_confidence": 0.22670951559245567,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 86719,
+        "rating": 9.0,
+        "context_text": "ms and headaches and even some insomnia. My M.D. prescribed Triavil 4mg Trilafon / 10mg Elavil. This was many years ago and I remember that it had a very quick effect on me. Anxiety gone in one day and depression was almost totally eliminate",
+        "distance": 107,
+        "same_sentence": false,
+        "confidence": 0.22670951559245567
+      }
+    ]
+  },
+  {
+    "drug_name": "Elavil",
+    "event_term": "anxiety",
+    "mention_count": 1,
+    "max_confidence": 0.2214879768129269,
+    "avg_confidence": 0.2214879768129269,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 86719,
+        "rating": 9.0,
+        "context_text": "me insomnia. My M.D. prescribed Triavil 4mg Trilafon / 10mg Elavil. This was many years ago and I remember that it had a very quick effect on me. Anxiety gone in one day and depression was almost totally eliminate",
+        "distance": 80,
+        "same_sentence": false,
+        "confidence": 0.2214879768129269
+      }
+    ]
+  },
+  {
+    "drug_name": "Trazodone",
+    "event_term": "dry mouth",
+    "mention_count": 1,
+    "max_confidence": 0.20391780794735162,
+    "avg_confidence": 0.20391780794735162,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for me. No side effects from either except for dry mouth.\"",
+        "distance": 89,
+        "same_sentence": false,
+        "confidence": 0.20391780794735162
+      }
+    ]
+  },
+  {
+    "drug_name": "Wellbutrin",
+    "event_term": "dry mouth",
+    "mention_count": 1,
+    "max_confidence": 0.19560425176637444,
+    "avg_confidence": 0.19560425176637444,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "as diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for me. No side effects from either except for dry mouth.\"",
+        "distance": 106,
+        "same_sentence": false,
+        "confidence": 0.19560425176637444
+      }
+    ]
+  },
+  {
+    "drug_name": "Wellbutrin XL",
+    "event_term": "dry mouth",
+    "mention_count": 1,
+    "max_confidence": 0.19560425176637444,
+    "avg_confidence": 0.19560425176637444,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "as diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for me. No side effects from either except for dry mouth.\"",
+        "distance": 103,
+        "same_sentence": false,
+        "confidence": 0.19560425176637444
+      }
+    ]
+  },
+  {
+    "drug_name": "Trazodone",
+    "event_term": "depression",
+    "mention_count": 1,
+    "max_confidence": 0.1873000792356013,
+    "avg_confidence": 0.1873000792356013,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "ressed and hadn't slept in 4 days. Was diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for me. No side ef",
+        "distance": 44,
+        "same_sentence": false,
+        "confidence": 0.1873000792356013
+      }
+    ]
+  },
+  {
+    "drug_name": "Trazodone",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.17913058425268305,
+    "avg_confidence": 0.17913058425268305,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "'t slept in 4 days. Was diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for me. No side ef",
+        "distance": 31,
+        "same_sentence": false,
+        "confidence": 0.17913058425268305
+      }
+    ]
+  },
+  {
+    "drug_name": "Wellbutrin",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.17466200515755004,
+    "avg_confidence": 0.17466200515755004,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "'t slept in 4 days. Was diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle f",
+        "distance": 13,
+        "same_sentence": false,
+        "confidence": 0.17466200515755004
+      }
+    ]
+  },
+  {
+    "drug_name": "Wellbutrin XL",
+    "event_term": "insomnia",
+    "mention_count": 1,
+    "max_confidence": 0.17466200515755004,
+    "avg_confidence": 0.17466200515755004,
+    "faers_known": false,
+    "faers_report_count": 0,
+    "drilldowns": [
+      {
+        "review_id": 32111,
+        "rating": 10.0,
+        "context_text": "'t slept in 4 days. Was diagnosed with manic depression and insomnia. Was put on Wellbutrin XL and trazodone for sleep. They both have been a miracle for",
+        "distance": 13,
+        "same_sentence": false,
+        "confidence": 0.17466200515755004
+      }
+    ]
+  }
+]
