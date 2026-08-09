@@ -22,12 +22,23 @@ interface Signal {
   drilldowns: Drilldown[];
 }
 
+interface ClassifierMetrics {
+  model: string;
+  trained: boolean;
+  train_size?: number;
+  holdout_size?: number;
+  holdout_accuracy?: number | null;
+  holdout_roc_auc?: number | null;
+  holdout_f1?: number | null;
+}
+
 interface Stats {
   total_reviews: number;
   total_pairs: number;
   total_high_confidence_pairs: number;
   pct_known: number;
   pct_novel: number;
+  classifier_metrics?: ClassifierMetrics;
 }
 
 export default function DashboardPage() {
@@ -69,6 +80,12 @@ export default function DashboardPage() {
     if (faersFilter === "novel") items = items.filter((s) => !s.faers_known);
     return [...items].sort((a, b) => b.max_confidence - a.max_confidence);
   }, [signals, search, faersFilter]);
+
+  const topPairs = useMemo(() => {
+    return [...signals]
+      .sort((a, b) => b.mention_count - a.mention_count)
+      .slice(0, 10);
+  }, [signals]);
 
   if (loading) {
     return (
@@ -116,6 +133,22 @@ export default function DashboardPage() {
             This system reads real patient reviews from Drugs.com, automatically identifies which drug and side effect each person is describing,
             scores the relationship using machine learning, and cross-checks it against the FDA's official adverse event database (FAERS).
             The goal: surface drug safety signals that may not yet be officially documented.
+          </p>
+        </div>
+
+        {/* ── Disclaimer ── */}
+        <div style={{
+          marginBottom: 40, padding: "14px 18px", background: "#fff8ec",
+          border: "1px solid #f0dfb8", borderRadius: 10, display: "flex", gap: 12,
+        }}>
+          <span style={{ fontSize: 16 }}>⚠️</span>
+          <p style={{ fontSize: 12.5, color: "#7a5c1e", lineHeight: 1.7 }}>
+            <strong>Research prototype — not a clinical or regulatory tool.</strong> Signals come from
+            unstructured, patient-written reviews (not clinical records) via dictionary-based NER.
+            Confidence scores come from a classifier trained with <em>weak supervision</em> (star rating as a
+            proxy label, not a ground-truth adverse-event annotation). &quot;Novel&quot; means &quot;not found in this
+            FAERS query&quot;, not medically confirmed. Every signal here is meant for human review, not as a
+            diagnostic or safety claim.
           </p>
         </div>
 
@@ -185,6 +218,62 @@ export default function DashboardPage() {
             ))}
           </div>
         </div>
+
+        {/* ── ML classifier quality ── */}
+        {stats.classifier_metrics?.trained && stats.classifier_metrics.holdout_accuracy != null && (
+          <div style={{ marginBottom: 48 }}>
+            <h2 style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase", color: "#999", marginBottom: 6 }}>
+              Classifier Quality — Held-Out Evaluation
+            </h2>
+            <p style={{ fontSize: 12, color: "#aaa", marginBottom: 16 }}>
+              TF-IDF + Logistic Regression, trained on weak labels from star rating. Metrics below are
+              computed on a 20% stratified split the model never trained on — not training-set numbers.
+            </p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16 }}>
+              {[
+                { value: `${(stats.classifier_metrics.holdout_accuracy! * 100).toFixed(1)}%`, label: "Holdout Accuracy" },
+                { value: stats.classifier_metrics.holdout_roc_auc!.toFixed(3), label: "Holdout ROC-AUC" },
+                { value: stats.classifier_metrics.holdout_f1!.toFixed(3), label: "Holdout F1" },
+                { value: `${stats.classifier_metrics.train_size} / ${stats.classifier_metrics.holdout_size}`, label: "Train / Holdout N" },
+              ].map((c) => (
+                <div key={c.label} style={{ background: "#fff", border: "1px solid #e8e8e8", borderRadius: 10, padding: "18px 20px" }}>
+                  <div style={{ fontSize: 24, fontWeight: 700, color: "#111" }}>{c.value}</div>
+                  <div style={{ fontSize: 12, color: "#999", marginTop: 4 }}>{c.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* ── Top 10 bar chart ── */}
+        {topPairs.length > 0 && (
+          <div style={{ marginBottom: 48 }}>
+            <h2 style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase", color: "#999", marginBottom: 16 }}>
+              Top 10 Drug–Event Pairs by Review Frequency
+            </h2>
+            <div style={{ background: "#fff", border: "1px solid #e8e8e8", borderRadius: 10, padding: "20px 24px", display: "flex", flexDirection: "column", gap: 10 }}>
+              {topPairs.map((s) => {
+                const max = topPairs[0].mention_count;
+                const pct = Math.max(4, Math.round((s.mention_count / max) * 100));
+                return (
+                  <div key={`${s.drug_name}__${s.event_term}`} style={{ display: "grid", gridTemplateColumns: "220px 1fr 50px", alignItems: "center", gap: 12 }}>
+                    <span style={{ fontSize: 12.5, color: "#333", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                      {s.drug_name} → {s.event_term}
+                    </span>
+                    <div style={{ height: 10, background: "#f0f0f0", borderRadius: 5, overflow: "hidden" }}>
+                      <div style={{ width: `${pct}%`, height: "100%", background: s.faers_known ? "#8fb8a8" : "#111" }} />
+                    </div>
+                    <span style={{ fontSize: 12, color: "#888", textAlign: "right" }}>{s.mention_count}</span>
+                  </div>
+                );
+              })}
+            </div>
+            <p style={{ fontSize: 11, color: "#bbb", marginTop: 10 }}>
+              Bar color: <span style={{ color: "#111" }}>■</span> novel signal &nbsp;
+              <span style={{ color: "#8fb8a8" }}>■</span> known in FAERS
+            </p>
+          </div>
+        )}
 
         {/* ── Signals table ── */}
         <div>

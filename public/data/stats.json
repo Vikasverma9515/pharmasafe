@@ -1,7 +1,16 @@
 {
-  "total_reviews": 500,
-  "total_pairs": 145,
-  "total_high_confidence_pairs": 50,
-  "pct_known": 76.0,
-  "pct_novel": 24.0
+  "total_reviews": 5000,
+  "total_pairs": 663,
+  "total_high_confidence_pairs": 347,
+  "pct_known": 54.8,
+  "pct_novel": 45.2,
+  "classifier_metrics": {
+    "model": "tfidf_logreg",
+    "trained": true,
+    "train_size": 1078,
+    "holdout_size": 270,
+    "holdout_accuracy": 0.8519,
+    "holdout_roc_auc": 0.8696,
+    "holdout_f1": 0.6296
+  }
 }

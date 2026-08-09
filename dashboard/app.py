@@ -90,6 +90,16 @@ if stats is None or signals is None:
     )
     st.stop()
 
+st.warning(
+    "⚠️ **Research prototype, not a clinical or regulatory tool.** Signals are extracted from "
+    "unstructured, patient-written reviews (not clinical data) using dictionary-based NER, and "
+    "confidence scores come from a classifier trained with weak supervision (star rating as a proxy "
+    "label, not ground-truth adverse-event annotations). \"Novel\" means *not found in this FAERS "
+    "query*, not medically confirmed — every signal here is for human review, never a diagnostic or "
+    "safety claim.",
+    icon="⚠️",
+)
+
 # ───────────────────────────────────────────────────────────────────────────────
 # Sidebar filters
 # ───────────────────────────────────────────────────────────────────────────────
@@ -138,6 +148,35 @@ with c4:
     </div>""", unsafe_allow_html=True)
 
 st.markdown("<br>", unsafe_allow_html=True)
+
+# ───────────────────────────────────────────────────────────────────────────────
+# ML model quality panel — holdout metrics, not training-set numbers
+# ───────────────────────────────────────────────────────────────────────────────
+clf_metrics = stats.get("classifier_metrics") or {}
+if clf_metrics.get("trained") and clf_metrics.get("holdout_accuracy") is not None:
+    st.subheader("🤖 Classifier Quality (held-out evaluation)")
+    st.caption(
+        "TF-IDF + Logistic Regression, trained on weak labels derived from star rating. "
+        "Metrics below are computed on a 20% stratified split the model never trained on."
+    )
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Holdout Accuracy", f"{clf_metrics['holdout_accuracy']*100:.1f}%")
+    m2.metric("Holdout ROC-AUC", f"{clf_metrics['holdout_roc_auc']:.3f}")
+    m3.metric("Holdout F1", f"{clf_metrics['holdout_f1']:.3f}")
+    m4.metric("Train / Holdout N", f"{clf_metrics['train_size']} / {clf_metrics['holdout_size']}")
+    st.divider()
+elif clf_metrics.get("trained"):
+    st.info(
+        "Classifier was trained on all weakly-labeled examples "
+        f"(n={clf_metrics.get('train_size', '?')}); the sample was too small this run for a "
+        "held-out split, so no independent accuracy is reported."
+    )
+elif clf_metrics:
+    st.info(
+        "Not enough weakly-labeled examples this run to train the Logistic Regression model — "
+        "confidence scores fell back to a rating/distance heuristic. Increase --sample-size to train "
+        "the real classifier."
+    )
 
 # ───────────────────────────────────────────────────────────────────────────────
 # Filter signals

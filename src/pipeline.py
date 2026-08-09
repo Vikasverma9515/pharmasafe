@@ -18,14 +18,20 @@ def export_to_json(data_dir="data", public_dir="public/data"):
     
     reviews_path = os.path.join(data_dir, "clean_reviews.parquet")
     validated_path = os.path.join(data_dir, "validated_signals.parquet")
-    
+    metrics_path = os.path.join(data_dir, "classifier_metrics.json")
+
     if not (os.path.exists(reviews_path) and os.path.exists(validated_path)):
         print("Error: validated_signals.parquet or clean_reviews.parquet not found. Cannot export.")
         return
-        
+
     df_reviews = pd.read_parquet(reviews_path)
     df_signals = pd.read_parquet(validated_path)
-    
+
+    classifier_metrics = {}
+    if os.path.exists(metrics_path):
+        with open(metrics_path, 'r', encoding='utf-8') as f:
+            classifier_metrics = json.load(f)
+
     total_reviews = len(df_reviews)
     
     if df_signals.empty:
@@ -35,7 +41,8 @@ def export_to_json(data_dir="data", public_dir="public/data"):
                 "total_reviews": total_reviews,
                 "total_pairs": 0,
                 "pct_known": 0,
-                "pct_novel": 0
+                "pct_novel": 0,
+                "classifier_metrics": classifier_metrics
             }, f, indent=2)
         with open(os.path.join(public_dir, "signals.json"), "w") as f:
             json.dump([], f, indent=2)
@@ -114,7 +121,8 @@ def export_to_json(data_dir="data", public_dir="public/data"):
         "total_pairs": total_pairs,
         "total_high_confidence_pairs": total_high_conf,
         "pct_known": round(pct_known, 1),
-        "pct_novel": round(pct_novel, 1)
+        "pct_novel": round(pct_novel, 1),
+        "classifier_metrics": classifier_metrics
     }
     
     # Write files

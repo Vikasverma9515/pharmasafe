@@ -1,10 +1,13 @@
 import os
+import json
 import argparse
 import pandas as pd
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score, roc_auc_score, f1_score
 import re
 
 def get_sentence_context(text, drug_span, event_span):
@@ -78,15 +81,55 @@ def run_classifier(data_dir="data"):
     # Check if we have both classes represented to train the model
     has_two_classes = (df_train['weak_label'] == 1).any() and (df_train['weak_label'] == 0).any()
     
+    metrics = {"model": "heuristic_fallback", "trained": False}
+
     if has_two_classes and len(df_train) >= 10:
         print("Training Logistic Regression classifier with TF-IDF features...")
-        pipeline = Pipeline([
-            ('tfidf', TfidfVectorizer(ngram_range=(1, 2), max_features=1000, stop_words='english')),
-            ('clf', LogisticRegression(C=1.0, class_weight='balanced', random_state=42))
-        ])
-        
+
+        def make_pipeline():
+            return Pipeline([
+                ('tfidf', TfidfVectorizer(ngram_range=(1, 2), max_features=1000, stop_words='english')),
+                ('clf', LogisticRegression(C=1.0, class_weight='balanced', random_state=42))
+            ])
+
+        # Hold out a stratified slice to report real (non-training) accuracy/AUC.
+        # This is what proves the model learned something beyond the training data,
+        # rather than just reporting fit-time scores.
+        can_holdout = len(df_train) >= 20 and df_train['weak_label'].value_counts().min() >= 2
+        if can_holdout:
+            X_train, X_holdout, y_train, y_holdout = train_test_split(
+                df_train['context_text'], df_train['weak_label'],
+                test_size=0.2, random_state=42, stratify=df_train['weak_label']
+            )
+            eval_pipeline = make_pipeline()
+            eval_pipeline.fit(X_train, y_train)
+            holdout_probs = eval_pipeline.predict_proba(X_holdout)[:, list(eval_pipeline.classes_).index(1)]
+            holdout_preds = (holdout_probs >= 0.5).astype(int)
+
+            metrics = {
+                "model": "tfidf_logreg",
+                "trained": True,
+                "train_size": int(len(X_train)),
+                "holdout_size": int(len(X_holdout)),
+                "holdout_accuracy": round(float(accuracy_score(y_holdout, holdout_preds)), 4),
+                "holdout_roc_auc": round(float(roc_auc_score(y_holdout, holdout_probs)), 4),
+                "holdout_f1": round(float(f1_score(y_holdout, holdout_preds)), 4),
+            }
+            print(f"Holdout evaluation (never seen during training): "
+                  f"accuracy={metrics['holdout_accuracy']}, "
+                  f"roc_auc={metrics['holdout_roc_auc']}, "
+                  f"f1={metrics['holdout_f1']} "
+                  f"(n={metrics['holdout_size']})")
+        else:
+            print("Warning: too few labeled examples per class for a meaningful holdout split; "
+                  "skipping evaluation and training on all labeled data.")
+            metrics = {"model": "tfidf_logreg", "trained": True, "train_size": int(len(df_train)),
+                       "holdout_size": 0, "holdout_accuracy": None, "holdout_roc_auc": None, "holdout_f1": None}
+
+        # Final model used for scoring is fit on all available weakly-labeled data
+        pipeline = make_pipeline()
         pipeline.fit(df_train['context_text'], df_train['weak_label'])
-        
+
         # Predict probability for all candidates
         # class 1 corresponds to index 1 in classes_
         class_1_idx = list(pipeline.classes_).index(1)
@@ -123,10 +166,17 @@ def run_classifier(data_dir="data"):
         
     # Drop temp columns before saving
     output_df = df_candidates.drop(columns=['weak_label', 'rating'])
-    
+
     output_path = os.path.join(data_dir, "scored_pairs.parquet")
     output_df.to_parquet(output_path, index=False)
     print(f"Saved scored pairs to {output_path}")
+
+    metrics_path = os.path.join(data_dir, "classifier_metrics.json")
+    with open(metrics_path, 'w', encoding='utf-8') as f:
+        json.dump(metrics, f, indent=2)
+    print(f"Saved classifier evaluation metrics to {metrics_path}")
+
+    return metrics
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Classify Candidate Drug-Event Pairs")
